@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide</title>
+    <link rel="stylesheet" href="/static/css/index.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <input type="checkbox" id="sidebar-active"/>
+
+        <label for="sidebar-active" class="open-sidebar-button">
+            <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6H20M4 12H20M4 18H20" stroke="#FFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </label>
+
+        <h1 id="page-title" class="nav-title"></h1>
+
+        <div class="links-container">
+            <label for="sidebar-active" class="close-sidebar-button">
+                <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="Menu / Close_MD">
+                        <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#FFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                </svg>
+            </label>
+            <img class="logo" src="/static/images/burd_logo.png " alt="logo" height="60px">
+            <a href="/welcome" class="nav__link" data-link>👋 WELCOME</a>
+            <a href="/apps" class="nav__link" data-link>📱 APPS & USAGE</a>
+            <a href="/details" class="nav__link" data-link>🗒️ DETAILS</a>
+            <a href="/salary" class="nav__link" data-link>💰 SALARY</a>
+            <a href="/shifts" class="nav__link" data-link>📆 SHIFTS</a>
+            <a href="/starting" class="nav__link" data-link>⚡️ STARTING YOUR SHIFT</a>
+            <a href="/packing" class="nav__link" data-link>📦 PACKING</a>
+            <a href="/delivering" class="nav__link" data-link>🚚 DELIVERING</a>
+            <a href="/ending" class="nav__link" data-link>🏁 ENDING YOUR SHIFT</a>
+            <a href="/complete" class="nav__link" data-link>🏅 WHAT'S NEXT?</a>
+        </div>
+    </nav>
+    <div id="app"></div>
+    <script type="module" src="/static/js/index.js"></script>
+    <script>
+        document.querySelectorAll('.nav__link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('sidebar-active').checked = false;
+            });
+        });
+    </script>
+</body>
+</html>
