@@ -26,7 +26,7 @@ export default class extends AbstractView {
               </p>
               <p>
                 You can find more details 
-                <a href="https://burd.thony.tech/details" target="_blank">here</a>.
+                <a href="/details" data-link>here</a>.
               </p>
             </section>
             

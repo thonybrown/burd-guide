@@ -68,7 +68,7 @@
 
         // ✅ ADD THIS RIGHT AFTER YOU RENDER
         const titles = {
-            "/welcome": "👋 WELCOME",
+            "/welcome": "🌇 WELCOME",
             "/apps": "📱 APPS & USAGE",
             "/details": "🗒️ DETAILS",
             "/salary": "💰 SALARY",

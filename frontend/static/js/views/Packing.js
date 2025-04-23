@@ -19,7 +19,7 @@ export default class extends AbstractView {
               <h2><span class="emoji">📍</span> MEETING SPOT</h2>
               <p>
                 You first have to appear at the meeting spot, which is on the second floor of the parking basement. It is important that you arrive on time, meeting times can be seen 
-                <a href="https://burd.thony.tech/shifts" target="_blank">here</a>.
+                <a href="/shifts" data-link>here</a>.
               </p>
             </section>
             
@@ -29,7 +29,7 @@ export default class extends AbstractView {
                 This is optional, however, you will see everybody using it to mark their packages with stop numbers.
               </p>
               <p>
-                Here is what one of our bikers says: 🧍‍♂️ “A marker is a must, it makes the delivering process so much easier”.
+                Here is what one of our bikers say: 🧍‍♂️ “A marker is a must, it makes the delivering process so much easier”.
               </p>
             </section>
             

@@ -22,8 +22,8 @@ export default class extends AbstractView {
               </p>
               <p>You can find the usage of the app here:</p>
               <ul>
-                <li><a href="https://burd.thony.tech/packing" target="_blank">For Packing</a></li>
-                <li><a href="https://burd.thony.tech/delivering" target="_blank">For Delivering</a></li>
+                <li><a href="/packing" data-link>For Packing</a></li>
+                <li><a href="/delivering" data-link>For Delivering</a></li>
               </ul>
             </section>
             

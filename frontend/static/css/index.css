@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 :root{
-    --color-1: #1b1f22;
+    --color-1: #1b1e1e;
     --text-color: #f0f0f0;
     --accent-color: #c2185b;
 }
@@ -27,10 +27,14 @@ a {
 }
 
 ul {
-    list-style-position: inside;
+    list-style-position: outside;
+    padding-left: 1.2em;
+
 }
 li {
     margin-bottom: 12px;
+    padding-left: 0.5em;
+
 }
 
 .emoji {
@@ -46,6 +50,7 @@ nav{
     align-items: center;
     border-bottom: 1px solid #363a40;
     box-shadow: 12px 0 5px rgba(0, 0, 0, 0.25);
+    font-weight: bold;
 }
 .links-container{
     height: 100%;
@@ -92,9 +97,9 @@ nav svg{
     font-size: 1.3rem;
     flex-grow: 1;
     text-align: center;
-    font-weight: 500;
     display: none;
     margin-right: 15%;
+    font-weight: inherit;
 }
 
 
