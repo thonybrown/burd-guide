@@ -154,7 +154,8 @@ nav svg{
     }
     .open-sidebar-button, .close-sidebar-button{
         padding: 20px;
-        display: block;
+        display: flex;
+        box-sizing: border-box;
     }
 
     #sidebar-active:checked ~ .links-container{
