@@ -156,13 +156,6 @@ nav svg{
         padding: 20px;
         display: flex;
         box-sizing: border-box;
-        overflow: hidden;
-    }
-
-    .open-sidebar-button:active, .close-sidebar-button:active {
-        transform: scale(0.98); /* Slightly reduce size when pressed to simulate a press effect */
-        transition: transform 0.2s ease; /* Smooth transition for pressing effect */
-
     }
 
     #sidebar-active:checked ~ .links-container{
