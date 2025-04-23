@@ -22,8 +22,8 @@ export default class extends AbstractView {
               </p>
               <p>You can find the usage of the app here:</p>
               <ul>
-                <li><a href="https://www.notion.so/6-PACKING-1cd484624800806c8927ea1e8b3a458a?pvs=21" target="_blank">For Packing</a></li>
-                <li><a href="https://www.notion.so/7-DELIVERING-1cd4846248008056bcbcff26479cff96?pvs=21" target="_blank">For Delivering</a></li>
+                <li><a href="https://burd.thony.tech/packing" target="_blank">For Packing</a></li>
+                <li><a href="https://burd.thony.tech/delivering" target="_blank">For Delivering</a></li>
               </ul>
             </section>
             

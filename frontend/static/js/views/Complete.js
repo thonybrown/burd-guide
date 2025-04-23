@@ -26,7 +26,7 @@ export default class extends AbstractView {
               </p>
               <p>
                 You can find more details 
-                <a href="https://www.notion.so/2-DETAILS-1cd48462480080f38033d32c57226db8?pvs=21" target="_blank">here</a>.
+                <a href="https://burd.thony.tech/details" target="_blank">here</a>.
               </p>
             </section>
             

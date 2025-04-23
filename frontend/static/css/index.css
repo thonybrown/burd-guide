@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 :root{
-    --color-1: #0f1016;
+    --color-1: #1b1f22;
     --text-color: #f0f0f0;
     --accent-color: #c2185b;
 }
@@ -10,18 +10,42 @@
 }
 html{
     font-size: 12pt;
-    font-family: Poppins, Segoe UI, Tahoma, sans-serif;
+    font-family: Helvetica, Arial, sans-serif;
 }
+
+h2 {
+    margin-bottom: 16px;
+    font-size: larger;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    color: var(--accent-color);
+}
+
+ul {
+    list-style-position: inside;
+}
+li {
+    margin-bottom: 12px;
+}
+
+.emoji {
+    font-size: 20pt;
+    padding: 5% ;
+}
+
 nav{
     height: 70px;
     background-color: var(--color-1);
     display: flex;
     justify-content: flex-start;
     align-items: center;
-}
-
-a {
-    color: var(--accent-color);
+    border-bottom: 1px solid #363a40;
+    box-shadow: 12px 0 5px rgba(0, 0, 0, 0.25);
 }
 .links-container{
     height: 100%;
@@ -30,17 +54,26 @@ a {
     flex-direction: row;
     align-items: center;
 }
-nav a{
+nav a {
+    border-radius: 16px;
     height: 100%;
     padding: 0 20px;
     display: flex;
     align-items: center;
     text-decoration: none;
     color: var(--text-color);
+    cursor: pointer;
+    border: 0.8px solid transparent;
+    box-sizing: border-box;
+    transition: color 0.3s ease, background-color 0.3s ease;
 }
-nav a:hover{
-    background-color: var(--accent-color);
+
+nav a:hover {
+    color: white; /* Change text color */
+    border-color: #c5859e;
+    background-color: var(--accent-color); /* Smooth background color change */
 }
+
 nav .home-link{
     margin-right: auto;
 }
@@ -64,19 +97,32 @@ nav svg{
     margin-right: 15%;
 }
 
+
+
 @media(max-width: 2000px){
+    .nav {
+        position: sticky;
+        top: 0;
+        z-index: 999;
+    }
     .nav-title {
         display: block;
     }
+
+    .nav-footer {
+        padding-bottom: 500px;
+        margin-bottom: 500px;
+        display: block;
+    }
+
 
     .links-container{
         flex-direction: column;
         align-items: flex-start;
 
-        height: 100vh; /* Full height */
+        height: 100%; /* Full height */
         overflow-y: auto; /* Enable vertical scroll */
         scrollbar-width: none;          /* Firefox */
-
 
         position: fixed;
         top: 0;
@@ -85,8 +131,10 @@ nav svg{
         width: 300px;
 
         background-color: var(--color-1);
-        box-shadow: -5px 0 5px rgba(0, 0, 0, 0.25);
-        transition: 0.50s ease-out;
+        box-shadow: 2px 0 5px rgba(0, 0, 0, 0.25);
+        transition: 0.25s ease-out;
+        border-right: 1px solid #2f3547;
+
     }
 
     .logo {
@@ -101,13 +149,14 @@ nav svg{
         box-sizing: border-box;
         height: auto;
         width: 100%;
-        padding: 20px 30px;
+        padding: 25px 30px;
         justify-content: flex-start;
     }
     .open-sidebar-button, .close-sidebar-button{
         padding: 20px;
         display: block;
     }
+
     #sidebar-active:checked ~ .links-container{
         left: 0;
     }
@@ -132,6 +181,7 @@ nav svg{
 
 /* Default Section Styling */
 section {
+    line-height: 1.55;
     background: #ffffff;
     border: 1px solid rgba(228, 228, 228, 0.8);
     border-radius: 16px;
@@ -140,6 +190,7 @@ section {
     margin-bottom: 2rem;
     transition: opacity 0.6s ease, transform 0.6s ease, background 0.3s, box-shadow 0.3s ease;
     position: relative;
+    color: var(--color-1);
 }
 
 section.warning {

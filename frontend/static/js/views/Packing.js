@@ -19,7 +19,7 @@ export default class extends AbstractView {
               <h2><span class="emoji">📍</span> MEETING SPOT</h2>
               <p>
                 You first have to appear at the meeting spot, which is on the second floor of the parking basement. It is important that you arrive on time, meeting times can be seen 
-                <a href="https://www.notion.so/4-SHIFTS-1cd48462480080c889f4e5ffdae6601d?pvs=21" target="_blank">here</a>.
+                <a href="https://burd.thony.tech/shifts" target="_blank">here</a>.
               </p>
             </section>
             
