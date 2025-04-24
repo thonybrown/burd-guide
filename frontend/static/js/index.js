@@ -14,11 +14,12 @@
         history.pushState(null, null, url);
 
         //Update the new entry
+        window.scrollTo(0, 0);
         router();
     }
 
 
-    //Im using async function here for the routes incase i need to request the server for a route
+    //Im using async function here for the routes in case i need to request the server for a route
     // before it is rendered on the client side.
     const router = async () => {
 
@@ -80,11 +81,25 @@
             "/complete": "🏅 WHAT'S NEXT?",
         };
 
+        // Set the active nav link
+        const setActiveNavLink = () => {
+            const currentPath = location.pathname;
+            document.querySelectorAll("nav a").forEach(link => {
+                if (link.getAttribute("href") === currentPath) {
+                    link.classList.add("active");
+                } else {
+                    link.classList.remove("active");
+                }
+            });
+        };
+
         const currentTitle = titles[location.pathname] || "👋 WELCOME";
         const titleEl = document.getElementById("page-title");
         if (titleEl) {
             titleEl.textContent = currentTitle;
         }
+
+        setActiveNavLink();
     };
 
     //This here is listening to the popstate listener.

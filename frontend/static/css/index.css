@@ -79,6 +79,12 @@ nav a:hover {
     background-color: var(--accent-color); /* Smooth background color change */
 }
 
+nav a.active {
+    color: white;
+    border-color: #c5859e;
+    background-color: var(--accent-color);
+}
+
 nav .home-link{
     margin-right: auto;
 }
@@ -157,6 +163,7 @@ nav svg{
         padding: 25px 30px;
         justify-content: flex-start;
     }
+
     .open-sidebar-button, .close-sidebar-button{
         padding: 20px;
         display: flex;
