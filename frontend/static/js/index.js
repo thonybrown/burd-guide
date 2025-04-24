@@ -14,8 +14,8 @@
         history.pushState(null, null, url);
 
         //Update the new entry
-        window.scrollTo(0, 0);
         router();
+        window.scrollTo(0, 0);
     }
 
 
@@ -98,6 +98,9 @@
         if (titleEl) {
             titleEl.textContent = currentTitle;
         }
+
+        const linksContainer = document.getElementById("linksnav");
+        linksContainer.scrollTo(0,0)
 
         setActiveNavLink();
     };
