@@ -19,7 +19,7 @@ export default class extends AbstractView {
               <h2><span class="emoji">🚴</span> FIRST SHIFT</h2>
               <p>
                 After you have done our <strong>introduction</strong> and went over this <strong>guide</strong>, you have to let us know that you would like to work by emailing 
-                <a href="mailto:bud@burd.dk">bud@burd.dk</a> or contacting your recruiter (not your instructor).
+                <a href="mailto:sami@burd.dk">sami@burd.dk</a>.
               </p>
               <p>
                 You will be receiving details about your <strong>first shift</strong> and <strong>Salto digital key</strong>. Make sure that this is properly addressed and you have the key in your phone before you access the basement floor.
