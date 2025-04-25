@@ -11,11 +11,14 @@
 
     //Avoid reloading the actual page when navigating by using HistoryAPI
     const navigateURL = url => {
-        history.pushState(null, null, url);
+        const targetPath = new URL(url, location.origin).pathname;
+        const currentPath = location.pathname;
 
-        //Update the new entry
-        router();
-        window.scrollTo(0, 0);
+        if (targetPath !== currentPath) {
+            history.pushState(null, null, url);
+            router();
+            window.scrollTo(0, 0);
+        }
     }
 
 
@@ -85,7 +88,6 @@
         const setActiveNavLink = () => {
             //Checks for current path location and also to treat "/" as "/welcome"
             let currentPath = location.pathname === "/" ? "/welcome" : location.pathname;
-            console.log(currentPath);
 
             //Goes through each nav a to check the match and set it either active or inactive
             document.querySelectorAll("nav a").forEach(link => {
