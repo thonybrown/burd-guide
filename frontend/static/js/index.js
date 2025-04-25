@@ -83,7 +83,11 @@
 
         // Set the active nav link
         const setActiveNavLink = () => {
-            const currentPath = location.pathname;
+            //Checks for current path location and also to treat "/" as "/welcome"
+            let currentPath = location.pathname === "/" ? "/welcome" : location.pathname;
+            console.log(currentPath);
+
+            //Goes through each nav a to check the match and set it either active or inactive
             document.querySelectorAll("nav a").forEach(link => {
                 if (link.getAttribute("href") === currentPath) {
                     link.classList.add("active");
@@ -93,7 +97,7 @@
             });
         };
 
-        const currentTitle = titles[location.pathname] || "👋 WELCOME";
+        const currentTitle = titles[location.pathname] || "🌇 WELCOME";
         const titleEl = document.getElementById("page-title");
         if (titleEl) {
             titleEl.textContent = currentTitle;
