@@ -122,9 +122,12 @@ nav svg{
     }
 
     .nav-footer {
-        padding-bottom: 500px;
-        margin-bottom: 500px;
         display: block;
+    }
+
+    .nav-header {
+        display: flex !important;
+        padding-bottom: 5%;
     }
 
 
@@ -150,7 +153,7 @@ nav svg{
     }
 
     .logo {
-        padding: 0px 0px 30px 30px;
+        padding: 20px 0px 30px 30px;
     }
 
     .links-container::-webkit-scrollbar {
@@ -166,9 +169,13 @@ nav svg{
     }
 
     .open-sidebar-button, .close-sidebar-button{
-        padding: 20px;
         display: flex;
         box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .close-sidebar-button {
+        padding-top: 38px;
     }
 
     #sidebar-active:checked ~ .links-container{
