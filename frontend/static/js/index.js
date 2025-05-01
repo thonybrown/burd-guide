@@ -1,15 +1,15 @@
-    import Welcome from "./views/Welcome.js";
-    import Apps from "./views/Apps.js";
-    import Details from "./views/Details.js";
-    import Salary from "./views/Salary.js";
-    import Shifts from "./views/Shifts.js";
-    import StartingYourShift from "./views/StartingYourShift.js";
-    import Packing from "./views/Packing.js";
-    import Delivering from "./views/Delivering.js";
-    import EndingYourShift from "./views/EndingYourShift.js";
-    import Complete from "./views/Complete.js";
+import Welcome from "./views/Welcome.js";
+import Apps from "./views/Apps.js";
+import Details from "./views/Details.js";
+import Salary from "./views/Salary.js";
+import Shifts from "./views/Shifts.js";
+import StartingYourShift from "./views/StartingYourShift.js";
+import Packing from "./views/Packing.js";
+import Delivering from "./views/Delivering.js";
+import EndingYourShift from "./views/EndingYourShift.js";
+import Complete from "./views/Complete.js";
 
-    //Avoid reloading the actual page when navigating by using HistoryAPI
+//Avoid reloading the actual page when navigating by using HistoryAPI
     const navigateURL = url => {
         const targetPath = new URL(url, location.origin).pathname;
         const currentPath = location.pathname;
@@ -108,7 +108,66 @@
         const linksContainer = document.getElementById("linksnav");
         linksContainer.scrollTo(0,0)
 
+        //Defines the current path and treates "/" path as "/welcome"
+        const currentPath = location.pathname === "/" ? "/welcome" : location.pathname;
+        //Here it is going to find the index of the current path.
+        const index = routes.findIndex(r => r.path === currentPath);
+
+        //Returns the amount of total available routes
+        const totalPages = routes.length;
+
+        window.routePagination =  (direction) => {
+
+            // Fail-safe
+            if (index === -1) return;
+
+            //Is going to set the index based on what button you pressed with the given direction -1 or +1
+            const newIndex = index + direction;
+
+            //Makes sure that the list of the pages are not out of bounds
+            if (newIndex >= 0 && newIndex < routes.length) {
+
+                //Here it uses the already defined URL handler for this SPA to navigate through the pages and render it.
+                navigateURL(routes[newIndex].path);
+            }
+        };
+
+        const pageIndicator = () => {
+
+            document.getElementById("page-indicator").textContent = `${index+1}/${totalPages}`;
+            const backButton = document.getElementById("back-button");
+            const nextButton = document.getElementById("next-button");
+
+            if (index+1 === totalPages) {
+                console.log("Ended!")
+
+                nextButton.classList.add("inactive");
+                nextButton.disabled = true;
+
+                confetti({
+                    particleCount: 100,
+                    spread: 70,
+                    origin: { y: 0.99 },
+                });
+
+            }
+            else {
+                nextButton.classList.remove("inactive");
+                nextButton.disabled = false;
+            }
+
+            if (index+1 === 1) {
+                console.log("Startd!")
+                backButton.classList.add("inactive");
+                backButton.disabled = true;
+            }
+            else {
+                backButton.disabled = false;
+                backButton.classList.remove("inactive");
+            }
+        }
         setActiveNavLink();
+        pageIndicator();
     };
 
     //This here is listening to the popstate listener.
@@ -119,7 +178,6 @@
         //Allows to use navigateURL function instead of using the default reloading page when clicking on the links
         //Here I used a deligated event listener "click" if i plan to add more content, it would make the links work
         document.body.addEventListener('click', ev => {
-            router();
             //Check if the element has [data-link] property, as the link targets itself
             if (ev.target.matches("[data-link]")) {
                 //Will cancel the reload page devent
