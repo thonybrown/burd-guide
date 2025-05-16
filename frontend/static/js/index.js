@@ -27,7 +27,6 @@ import Complete from "./views/Complete.js";
     const router = async () => {
 
         //Routes list
-
         const routes = [
 
             //If the user goes on the path, it is going to run a function.
@@ -70,6 +69,7 @@ import Complete from "./views/Complete.js";
         //This will inject the selected route HTML elements to the index.html #app id.
         document.querySelector("#app").innerHTML = await view.getHTML();
 
+
         // ✅ ADD THIS RIGHT AFTER YOU RENDER
         const titles = {
             "/welcome": "🌇 WELCOME",
@@ -98,6 +98,54 @@ import Complete from "./views/Complete.js";
                 }
             });
         };
+
+
+        //Gets the section value of the specific query of the page
+        const getQueryData =() => {
+            const query = new  URLSearchParams(window.location.search);
+            return query.get("section")
+        }
+
+        //Gets the location of a marked id section
+
+        const sectionScrollLocation = (section) => {
+            const sectionElement = document.getElementById(section);
+
+            if (!sectionElement) {
+                console.log("Section not found:", section);
+                return;  // If the section is not found, do not attempt to scroll
+            }
+
+
+            //Scroll to section
+            const offset = -100;
+            const sectionLocation = sectionElement.getBoundingClientRect();
+            console.log("Scrolling to", sectionLocation.x, sectionLocation.y);
+            window.scrollTo({ top: sectionLocation.top + window.pageYOffset + offset, behavior: 'smooth' });
+
+            //Highlght animation
+            const shake = [
+                { transform: 'translate(1px, 1px) rotate(0deg)' },
+                { transform: 'translate(-1px, -2px) rotate(-1deg)' },
+                { transform: 'translate(-3px, 0px) rotate(1deg)' },
+                { transform: 'translate(3px, 2px) rotate(0deg)' },
+                { transform: 'translate(1px, -1px) rotate(1deg)' },
+                { transform: 'translate(-1px, 2px) rotate(-1deg)' },
+                { transform: 'translate(-3px, 1px) rotate(0deg)' },
+                { transform: 'translate(3px, 1px) rotate(-1deg)' },
+                { transform: 'translate(-1px, -1px) rotate(1deg)' },
+                { transform: 'translate(1px, 2px) rotate(0deg)' },
+                { transform: 'translate(1px, -2px) rotate(-1deg)' }
+            ];
+            const shakeDuration = {
+                duration: 300,
+                iterations: 2,
+            };
+
+
+            sectionElement.animate(shake, shakeDuration);
+        }
+
 
         const currentTitle = titles[location.pathname] || "🌇 WELCOME";
         const titleEl = document.getElementById("page-title");
@@ -166,8 +214,17 @@ import Complete from "./views/Complete.js";
                 backButton.classList.remove("inactive");
             }
         }
+
+
         setActiveNavLink();
         pageIndicator();
+
+        const section = getQueryData();
+        console.log("Section:", section);
+        if (section) {
+            sectionScrollLocation(section);
+        }
+
     };
 
     //This here is listening to the popstate listener.

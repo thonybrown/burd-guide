@@ -15,7 +15,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="meeting-spot">
               <h2><span class="emoji">📍</span> MEETING SPOT</h2>
               <p>
                 You first have to appear at the meeting spot, which is on the second floor of the parking basement. It is important that you arrive on time, meeting times can be seen 
@@ -23,7 +23,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="keep-a-marker-with-you">
               <h2><span class="emoji">🖊️</span> KEEP A MARKER WITH YOU</h2>
               <p>
                 This is optional, however, you will see everybody using it to mark their packages with stop numbers.
@@ -33,7 +33,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="app-scanning-for-packing">
               <h2><span class="emoji">📱</span> APP SCANNING FOR PACKING</h2>
               <ul>
                 <li>Walk to the entrance area to get an internet connection and wait for the cage number to appear. <em>(Todo: Where to find the spot to get internet connection)</em></li>
@@ -43,12 +43,12 @@ export default class extends AbstractView {
               </ul>
             </section>
             
-            <section>
+            <section id="package-placement">
               <h2><span class="emoji">📦</span> PACKAGE PLACEMENT</h2>
               <p><em>(Todo)</em></p>
             </section>
             
-            <section>
+            <section id="support-team">
               <h2><h2><span class="emoji">☎️</span> SUPPORT TEAM</h2>
               <p>
                 If you are missing one of your packages or the package is damaged, the correct way is to call our support team at <strong>54 54 37 20</strong> so that they can remove the stop from your route.
