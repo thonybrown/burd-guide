@@ -22,7 +22,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="app-scanning-for-delivering">
               <h2><span class="emoji">📱</span> APP SCANNING FOR DELIVERING</h2>
               <ul>
                 <li>Press start your trip, and click on the paper plane icon [🛩️] to automatically have the address set in the <strong>Google Maps</strong>.</li>
@@ -32,21 +32,21 @@ export default class extends AbstractView {
               </ul>
             </section>
             
-            <section>
+            <section id="package-placement">
               <h2><span class="emoji">🚪</span> PACKAGE PLACEMENT</h2>
               <p>
                 We never leave packages on the streets, unless it’s a private building. If the instructions say to leave it behind the door, then it is always behind the apartment door or a private building door.
               </p>
             </section>
             
-            <section>
+            <section id="issues-with-the-address">
               <h2><span class="emoji">🏘️</span> ISSUES WITH THE ADDRESS</h2>
               <p>
                 If the address is wrong, you should spend no more than 5 minutes extra to deliver the package to the actual address. If more time than that is necessary, choose the option that you cannot find the address.
               </p>
             </section>
             
-            <section>
+            <section id="location-image">
               <h2><span class="emoji">📷</span> LOCATION IMAGE</h2>
               <p>
                 After delivering a package, you have to take a picture of the <strong>location</strong> — either the apartment door or the building, but not the package. Make sure that the customer is not in the picture.
@@ -56,7 +56,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="customer-tracking">
               <h2><span class="emoji">📱</span> CUSTOMER TRACKING</h2>
               <p>
                 The customer will be able to track you on their web tracking site. There is a map where they will see you moving, but it is not always accurate as it takes time to update.
@@ -66,7 +66,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="handing-over-the-package">
               <h2><span class="emoji">🤗</span> HANDING OVER THE PACKAGE</h2>
               <p>
                 As part of Burd’s mission, we want to make sure to always greet with a smile and say:
@@ -77,7 +77,7 @@ export default class extends AbstractView {
               </ul>
             </section>
             
-            <section>
+            <section id="calling-the-customer">
               <h2><span class="emoji">📞</span> CALLING THE CUSTOMER</h2>
               <p>
                 When you need to call the customer, you have to <strong>call them twice</strong> and <strong>let it ring 4 times</strong> each time.
@@ -87,7 +87,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="support-team">
               <h2><h2><span class="emoji">☎️</span> SUPPORT TEAM</h2>
               <p>
                 If there are any problems or questions, like a bike breaking down or needing to end your trip while delivering, send an SMS or call <strong>54 54 37 20</strong>.

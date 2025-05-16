@@ -15,21 +15,21 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="uniform">
               <h2><span class="emoji">👕</span> UNIFORM</h2>
               <p>
                 We <strong>expect</strong> that you wear a vest. We also recommend wearing sneakers, and dark comfortable clothing that you don’t mind dirtying.
               </p>
             </section>
             
-            <section>
+            <section id="getting-started">
               <h2><span class="emoji">🔋</span> GETTING STARTED</h2>
               <p>
                 Unplug the battery charging cable. Then pull the bike out from the terminal and plug in the battery connector. After that, hold down Ⓜ️ button on the controller to power up the bike.
               </p>
             </section>
             
-            <section>
+            <section id="quick-check-on-the-bike">
               <h2><span class="emoji">🚲</span> QUICK CHECK ON THE BIKE</h2>
               <p>Before you start moving to the meeting place, you want to have a quick peek at the bike if everything is working:</p>
               <ul>
@@ -39,7 +39,7 @@ export default class extends AbstractView {
               </ul>
             </section>
             
-            <section>
+            <section id="lock-the-door">
               <h2><span class="emoji">🚪</span> LOCK THE DOOR</h2>
               <p>
                 Also don’t forget to close the door unless you see someone is coming. And off you go!

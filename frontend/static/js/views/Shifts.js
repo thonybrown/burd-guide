@@ -15,7 +15,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="schedule">
               <h2><span class="emoji">📅</span> SCHEDULE</h2>
               <p>
                 You're expected to work at least 1 shift per week, with a maximum of 4. Extra shifts can be requested through the 
@@ -26,7 +26,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="meeting-times">
               <h2><span class="emoji">🕒</span> MEETING TIMES</h2>
               <ul>
                 <li>Mondays: 18:40</li>
@@ -35,14 +35,14 @@ export default class extends AbstractView {
               </ul>
             </section>
             
-            <section>
+            <section id="ending-time">
               <h2><span class="emoji">🌙</span> ENDING TIME</h2>
               <p>
                 We are allowed to deliver until 22:30.
               </p>
             </section>
             
-            <section>
+            <section id="sick-days">
               <h2><span class="emoji">🤒</span> SICK DAYS</h2>
               <p>
                 If you’re feeling unwell, it is important to let us know before 12:00 on the day that you can’t work by emailing 
@@ -50,7 +50,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="insurance">
               <h2><span class="emoji">⚖️</span> INSURANCE</h2>
               <p>
                 All accidents during work will be covered by the insurance.

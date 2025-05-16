@@ -15,7 +15,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="first-shift">
               <h2><span class="emoji">🚴</span> FIRST SHIFT</h2>
               <p>
                 After you have done our <strong>introduction</strong> and went over this <strong>guide</strong>, you have to let us know that you would like to work by emailing 
@@ -30,21 +30,21 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="after-your-first-shift">
               <h2><span class="emoji">📧</span> AFTER YOUR FIRST SHIFT</h2>
               <p>
                 After giving it a try to see if the job is for you, we will send you an email about the fixed days you can choose to work with.
               </p>
             </section>
             
-            <section>
+            <section id="guidebook">
               <h2><span class="emoji">📖</span> GUIDEBOOK</h2>
               <p>
                 Don’t hesitate to return to the guide whenever you need a refresher on a certain topic or details, these will always be updated when something changes and will stay here forever.
               </p>
             </section>
             
-            <section>
+            <section id="don't-sweat-the-details">
               <h2><span class="emoji">😓</span> DON’T SWEAT THE DETAILS</h2>
               <p>
                 Do not worry much about the details, give them some 🍿 and let them sit at the back of your head. It is your attitude that helps you to grow the most and overall as a person.
@@ -54,7 +54,7 @@ export default class extends AbstractView {
               </p>
             </section>
             
-            <section>
+            <section id="best-of-luck">
               <h2><span class="emoji">🕊️</span> BEST OF LUCK</h2>
               <p>
                 Best of luck on your first shift and keep smiling!
