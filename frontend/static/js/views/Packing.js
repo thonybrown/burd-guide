@@ -19,7 +19,7 @@ export default class extends AbstractView {
               <h2><span class="emoji">📍</span> MEETING SPOT</h2>
               <p>
                 You first have to appear at the meeting spot, which is on the second floor of the parking basement. It is important that you arrive on time, meeting times can be seen 
-                <a href="/shifts" data-link>here</a>.
+                <a href="/shifts?section=meeting-times" data-link>here</a>.
               </p>
             </section>
             
