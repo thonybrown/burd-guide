@@ -159,6 +159,15 @@ nav a.active {
     background-color: var(--accent-color);
 }
 
+nav a.logo-link {
+    margin: 0;
+    padding: 0;
+    width: 0;
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+
 nav .home-link{
     margin-right: auto;
 }
