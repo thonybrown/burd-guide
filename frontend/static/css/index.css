@@ -66,7 +66,7 @@ nav{
     flex-direction: column;
     align-items: flex-start;
 
-    height: 100%; /* Full height */
+    height: 100%;
     overflow-y: auto; /* Enable vertical scroll */
     scrollbar-width: none;          /* Firefox */
 

@@ -5,7 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="feat(nav): add blur effect and disable background scroll when menu is open&#10;&#10;- Added CSS to blur the background content when the nav menu is opened,&#10;- Disabled background scrolling to prevent interaction with content while the menu is open">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/static/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/css/index.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -111,7 +110,7 @@
       <workItem from="1745289109403" duration="123435000" />
       <workItem from="1746843849760" duration="1883000" />
       <workItem from="1747174862447" duration="12421000" />
-      <workItem from="1747433051672" duration="13880000" />
+      <workItem from="1747433051672" duration="13938000" />
     </task>
     <task id="LOCAL-00001" summary="init commit">
       <option name="closed" value="true" />
@@ -345,7 +344,15 @@
       <option name="project" value="LOCAL" />
       <updated>1747448922773</updated>
     </task>
-    <option name="localTasksCounter" value="30" />
+    <task id="LOCAL-00030" summary="feat(nav): add blur effect and disable background scroll when menu is open&#10;&#10;- Added CSS to blur the background content when the nav menu is opened,&#10;- Disabled background scrolling to prevent interaction with content while the menu is open">
+      <option name="closed" value="true" />
+      <created>1747448975272</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1747448975272</updated>
+    </task>
+    <option name="localTasksCounter" value="31" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
