@@ -18,6 +18,7 @@ html{
     font-family: Helvetica, Arial, sans-serif;
 }
 
+
 h2 {
     margin-bottom: 16px;
     font-size: larger;
@@ -358,24 +359,36 @@ section.description {
         padding-top: 38px;
     }
 
-    #sidebar-active:checked ~ .links-container{
+    #sidebar-active:checked ~ .page-wrapper .links-container{
         left: 0;
     }
-    #sidebar-active:checked ~ #overlay{
+    #sidebar-active:checked ~ .page-wrapper #overlay {
         height: 100%;
         width: 100%;
+        display: block;
         position: fixed;
         top: 0;
         left: 0;
-        z-index: 998;
+        z-index: 995;
+        background-color: rgba(0, 0, 0, 0.09);
+    }
+
+    #sidebar-active:checked ~ .page-wrapper {
+        overflow: hidden;
+        position: fixed;
+    }
+
+    #sidebar-active:checked ~ .page-wrapper #app {
+        filter: blur(3px);
     }
 
     #app {
         padding: 2em;
         line-height: 1.5;
-        overflow-x: hidden;
+        overflow: hidden;
         margin-left: 0;
         margin-right: 0;
+        z-index: 996;
     }
 
 
