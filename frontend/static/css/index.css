@@ -68,7 +68,7 @@ nav{
 
     height: 100%;
     overflow-y: auto; /* Enable vertical scroll */
-    scrollbar-width: none;          /* Firefox */
+    scrollbar-width: none;
 
     position: fixed;
     top: 0;
