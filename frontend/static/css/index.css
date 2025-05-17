@@ -127,7 +127,7 @@ nav{
     color: dimgray;
     width: 75%;
 }
-nav a {
+.nav-body a {
 
     margin: 17px 17px 17px 17px;
     padding: 15px;
@@ -147,7 +147,7 @@ nav a {
     justify-content: flex-start;
 }
 
-nav a:hover {
+.nav-body a:hover {
     color: #fbabca;
     /*border-color: #c5859e;*/
     background-color: #252525;
@@ -157,15 +157,6 @@ nav a.active {
     color: white;
     border-color: #c5859e;
     background-color: var(--accent-color);
-}
-
-nav a.logo-link {
-    margin: 0;
-    padding: 0;
-    width: 0;
-    border: none;
-    outline: none;
-    background-color: transparent;
 }
 
 nav .home-link{

@@ -8,44 +8,45 @@
 </head>
 
 <body>
-    <nav class="nav">
-        <input type="checkbox" id="sidebar-active"/>
+<nav class="nav">
+    <input type="checkbox" id="sidebar-active"/>
 
-        <label for="sidebar-active" class="open-sidebar-button">
-            <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M4 6H20M4 12H20M4 18H20" stroke="#FFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-        </label>
+    <label for="sidebar-active" class="open-sidebar-button">
+        <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6H20M4 12H20M4 18H20" stroke="#FFF" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round"/>
+        </svg>
+    </label>
+    <label id="overlay" for="sidebar-active"></label>
+    <h1 id="page-title" class="nav-title"></h1>
 
-        <label id="overlay" for="sidebar-active"></label>
+    <div class="links-container" id="linksnav">
 
-        <h1 id="page-title" class="nav-title"></h1>
+        <div class="nav-header">
+            <a class="logo-link" href="/"><img class="logo" src="/static/images/burd_guide_edit.png" alt="logo"
+                                               height="50px"></a>
+            <label for="sidebar-active" class="close-sidebar-button">
+                <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="Menu / Close_MD">
+                        <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#FFF"
+                              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                </svg>
+            </label>
+        </div>
 
-        <div id="linksnav" class="links-container">
-            <div class="nav-header">
-                <a class="logo-link" href="/"><img class="logo" src="/static/images/burd_guide_edit.png " alt="logo" height="50px"></a>
-                <label for="sidebar-active" class="close-sidebar-button">
-                    <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <g id="Menu / Close_MD">
-                            <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#FFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </g>
-                    </svg>
-                </label>
-            </div>
-
-            <!--WILL BE USED FOR SECTION BASED SEARCH IN THE FUTURE--->
+        <div class="nav-body">
             <form>
                 <div class="search-container">
                     <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none" />
-                        <line x1="16.65" y1="16.65" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <line x1="16.65" y1="16.65" x2="21" y2="21" stroke="currentColor" stroke-width="2"
+                              stroke-linecap="round"/>
                     </svg>
-
                     <label for="search-input"></label>
-                    <input type="text" id="search-input" class="search-input" placeholder="Search here..." />
+                    <input type="text" id="search-input" class="search-input" placeholder="Search here..."/>
                 </div>
             </form>
-
             <a href="/welcome" class="nav__link" data-link><span class="emoji">🌇</span> WELCOME</a>
             <a href="/apps" class="nav__link" data-link><span class="emoji">📱</span> APPS & USAGE</a>
             <a href="/details" class="nav__link" data-link><span class="emoji">🗒️</span> DETAILS</a>
@@ -56,23 +57,23 @@
             <a href="/delivering" class="nav__link" data-link><span class="emoji">🚚</span> DELIVERING</a>
             <a href="/ending" class="nav__link" data-link><span class="emoji">🏁</span> ENDING YOUR SHIFT</a>
             <a href="/complete" class="nav__link" data-link><span class="emoji">🏅</span> WHAT'S NEXT?</a>
-            <div class="nav-footer"></div>
         </div>
-    </nav>
-    <div id="app"></div>
-    <div class="bottom-navigation">
-        <button id="back-button" onclick="routePagination(-1)">Back</button>
-        <span id="page-indicator"></span>
-        <button id="next-button" onclick="routePagination(1)">Next</button>
     </div>
-    <script type="module" src="/static/js/index.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
-    <script>
-        document.querySelectorAll(".nav__link").forEach(link => {
-            link.addEventListener('click', () => {
-                document.getElementById('sidebar-active').checked = false;
-            });
+</nav>
+<div id="app"></div>
+<div class="bottom-navigation">
+    <button id="back-button" onclick="routePagination(-1)">Back</button>
+    <span id="page-indicator"></span>
+    <button id="next-button" onclick="routePagination(1)">Next</button>
+</div>
+<script type="module" src="/static/js/index.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+<script>
+    document.querySelectorAll(".nav__link").forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('sidebar-active').checked = false;
         });
-    </script>
+    });
+</script>
 </body>
 </html>
