@@ -328,9 +328,9 @@ section.description {
         flex-direction: column;
         align-items: flex-start;
 
-        height: 100%; /* Full height */
-        overflow-y: auto; /* Enable vertical scroll */
-        scrollbar-width: none;          /* Firefox */
+        height: 100%;
+        overflow-y: auto;
+        scrollbar-width: none;
 
         position: fixed;
         top: 0;
