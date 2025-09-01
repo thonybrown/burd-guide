@@ -1,0 +1,45 @@
+{
+  "page": "🌇 WELCOME",
+  "path": "welcome",
+  "description": "👋 Hey there! We’re so happy to have you on board! We will guide you through everything you need to know",
+  "sections": [
+    {
+      "id": "evening-burds",
+      "title": "🌇EVENING BURDS",
+      "body": [
+        "We deliver packages in the evenings with a goal of putting a smile on people's faces and helping them make their lives easier.",
+        "When working with us, you'll be part of ensuring same-day delivery, getting packages to people's homes quickly with a big smile."
+      ]
+    },
+    {
+      "id": "who-is-it-for",
+      "title": "🕒WHO IS IT FOR?",
+      "body": [
+        "Ideal for students or anyone seeking a flexible, part-time role.",
+        "Great if you enjoy working independently, staying active, and being outdoors. It can even double as a workout."
+      ]
+    },
+    {
+      "id": "soft-skills",
+      "title": "🎯GAINS",
+      "body": [
+        "Whether it’s your first job or the latest in many, you’ll not only be delivering packages but also gaining valuable soft skills for your CV, such as problem-solving, people skills, and effective communication.",
+        "In case you're not from Copenhagen, you'll have the chance to explore and get to know the city better."
+      ]
+    },
+    {
+      "id": "charge-your-phone",
+      "title": "🔋CHARGE YOUR PHONE",
+      "body": [
+        "Remember to keep your phone charged! The apps require camera and GPS, which can drain a lot of battery. We recommend to keep a spare cable with you just in case. They also sell cables in Kvickly on the second floor, in case you forgot to bring one."
+      ]
+    },
+    {
+      "id": "stay-hydrated",
+      "title": "💧STAY HYDRATED",
+      "body": [
+        "Delivering can be tough work sometimes, so keep a water bottle with you!"
+      ]
+    }
+  ]
+}

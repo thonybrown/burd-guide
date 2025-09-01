@@ -5,9 +5,48 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="feat(routing): enable section query scroll across all pages&#10;&#10;-Added id attributes to all section elements to support query-based scrolling,&#10;-Section scroll/highlight logic now works across all routed pages,&#10;-Updated internal anchor links to use query-based section navigation.">
+      <change afterPath="$PROJECT_DIR$/frontend/static/images/burd_logo_small_square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/images/hot_dog_chill.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/images/hot_dogs_chilling.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/images/luffy.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/DataFetcher.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/DataRenderer.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/apps.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/bike.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/complete.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/delivering.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/details.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/endingyourshift.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/packing.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/pay.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/shifts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/startingyourshift.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/testcarousel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/welcome.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/searchengine/SearchEngine.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/searchengine/SearchRenderer.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/utils/ContentDataFetcher.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/static/js/utils/Utils.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/static/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/css/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/AbstractView.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/utils/AbstractDataFetcher.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Apps.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Apps.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Complete.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Complete.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Delivering.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Delivering.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Details.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Details.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/EndingYourShift.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/EndingYourShift.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Packing.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Packing.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Salary.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Salary.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Shifts.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Shifts.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/StartingYourShift.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/StartingYourShift.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Welcome.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Welcome.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/functions/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/functions/server.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/netlify.toml" beforeDir="false" afterPath="$PROJECT_DIR$/netlify.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -18,8 +57,9 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="HTML File" />
-        <option value="JavaScript File" />
         <option value="CSS File" />
+        <option value="package.json" />
+        <option value="JavaScript File" />
       </list>
     </option>
   </component>
@@ -44,6 +84,9 @@
     &quot;accountId&quot;: &quot;b88b8211-5646-4019-b421-b6aa6287db9e&quot;
   }
 }</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -55,44 +98,46 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "JavaScript Debug.index.html.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Node.js.Apps.js.executor": "Run",
-    "Node.js.Welcome.js.executor": "Run",
-    "Node.js.index.js.executor": "Run",
-    "Node.js.server.js.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "experimental/search-section-string-queries",
-    "last_opened_file_path": "/Users/thony/Documents/Web Projects/Guide/frontend/static/images",
-    "list.type.of.created.stylesheet": "CSS",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "/Users/thony/Library/Application Support/JetBrains/WebStorm2025.1/node/versions/22.14.0/bin/node",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
-    "ts.external.directory.path": "/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.Apps.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.JSONView.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.Welcome.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.index.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.server.js.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;#1 on experimental/search-section-string-queries&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/thony/Documents/Web Projects/Guide/frontend/static/js/pages&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;/Users/thony/Library/Application Support/JetBrains/WebStorm2025.1/node/versions/22.14.0/bin/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/frontend/static/js/pages" />
       <recent name="$PROJECT_DIR$/frontend/static/images" />
       <recent name="$PROJECT_DIR$/frontend/static/js/views" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/frontend/static/images" />
-      <recent name="$PROJECT_DIR$/functions" />
-      <recent name="$PROJECT_DIR$/node_modules" />
       <recent name="$PROJECT_DIR$/frontend/static/js" />
+      <recent name="$PROJECT_DIR$/frontend/static/js/utils" />
       <recent name="$PROJECT_DIR$/frontend/static" />
+      <recent name="$PROJECT_DIR$/functions" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -113,6 +158,16 @@
       <workItem from="1746843849760" duration="1883000" />
       <workItem from="1747174862447" duration="12421000" />
       <workItem from="1747433051672" duration="5528000" />
+      <workItem from="1747779850763" duration="930000" />
+      <workItem from="1747823846352" duration="29194000" />
+      <workItem from="1748115255926" duration="22880000" />
+      <workItem from="1748399895380" duration="16940000" />
+      <workItem from="1748632878410" duration="119926000" />
+      <workItem from="1750906808580" duration="172041000" />
+      <workItem from="1752448558295" duration="3523000" />
+      <workItem from="1752703746346" duration="44824000" />
+      <workItem from="1755398326624" duration="611000" />
+      <workItem from="1755695166532" duration="1219000" />
     </task>
     <task id="LOCAL-00001" summary="init commit">
       <option name="closed" value="true" />

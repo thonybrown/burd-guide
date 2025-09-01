@@ -1,13 +1,6 @@
-import Welcome from "./views/Welcome.js";
-import Apps from "./views/Apps.js";
-import Details from "./views/Details.js";
-import Salary from "./views/Salary.js";
-import Shifts from "./views/Shifts.js";
-import StartingYourShift from "./views/StartingYourShift.js";
-import Packing from "./views/Packing.js";
-import Delivering from "./views/Delivering.js";
-import EndingYourShift from "./views/EndingYourShift.js";
-import Complete from "./views/Complete.js";
+import ContentDataFetcher from "./utils/ContentDataFetcher.js";
+import SearchRenderer from "./searchengine/SearchRenderer.js";
+import DataRenderer from "./DataRenderer.js";
 
 //Avoid reloading the actual page when navigating by using HistoryAPI
     const navigateURL = url => {
@@ -16,31 +9,78 @@ import Complete from "./views/Complete.js";
 
         if (targetPath !== currentPath) {
             history.pushState(null, null, url);
-            router();
-            window.scrollTo(0, 0);
+            router().then(() => {
+                window.scrollTo(0, 0)
+                //window.scrollTo({ top: 0, behavior: 'smooth' });
+                document.getElementById('sidebar-active').checked = false;
+            });
         }
     }
 
 
-    //Im using async function here for the routes in case i need to request the server for a route
-    // before it is rendered on the client side.
+    //Im using async function here for the routes in case i need to request for a route
     const router = async () => {
 
         //Routes list
         const routes = [
+            { path: '/welcome', view: () => DataRenderer, jsonURL: "/static/js/pages/welcome.json" },
+            { path: '/apps', view: () => DataRenderer, jsonURL: "/static/js/pages/apps.json"},
+            { path: '/details', view: () => DataRenderer, jsonURL: "/static/js/pages/details.json" },
+            { path: '/pay', view: () => DataRenderer, jsonURL: "/static/js/pages/pay.json" },
+            { path: '/shifts', view: () => DataRenderer, jsonURL: "/static/js/pages/shifts.json" },
+            { path: '/bike', view: () => DataRenderer, jsonURL: "/static/js/pages/bike.json" },
+            { path: '/starting', view: () => DataRenderer, jsonURL: "/static/js/pages/startingyourshift.json" },
+            { path: '/packing', view: () => DataRenderer, jsonURL: "/static/js/pages/packing.json" },
+            { path: '/delivering', view: () => DataRenderer, jsonURL: "/static/js/pages/delivering.json" },
+            { path: '/ending', view: () => DataRenderer, jsonURL: "/static/js/pages/endingyourshift.json" },
+            { path: '/complete', view: () => DataRenderer, jsonURL: "/static/js/pages/complete.json" }
+        ];
 
-            //If the user goes on the path, it is going to run a function.
-            { path: '/welcome', view: () => Welcome },
-            { path: '/apps', view: () => Apps},
-            { path: '/details', view: () => Details},
-            { path: '/salary', view: () => Salary},
-            { path: '/shifts', view: () => Shifts},
-            { path: '/starting', view: () => StartingYourShift},
-            { path: '/packing', view: () => Packing},
-            { path: '/delivering', view: () => Delivering},
-            { path: '/ending', view: () => EndingYourShift},
-            { path: '/complete', view: () => Complete},
-        ]
+
+        //Go over each of the object jsonURL in routes and combine them into one, using ContentDataFetcher - Logic goes here
+
+        const searchEngine = new SearchRenderer("search-input");
+
+        for (const r of routes) {
+            const request = new Request(r.jsonURL);
+
+            try {
+                const response =  await fetch(request);
+                if (!response.ok) {
+                    console.error("Failed to load JSON:", response.statusText);
+                    null;
+                }
+                //Retrive data as json
+                const data = await response.json();
+
+                const sections = data.sections;
+
+                const page = data.page;
+                const pageURL = data.url;
+                let title = "";
+                let text = "";
+                let sectionId = "";
+
+                sections.forEach(section => {
+                    title = section.title;
+                    text = section.body;
+                    sectionId = section.id;
+
+                    searchEngine.getData().push({
+                        page: page,
+                        url: pageURL,
+                        title: title,
+                        text: text,
+                        section: sectionId
+                    });
+                });
+            } catch (error) {
+                console.error("Error fetching or parsing JSON:", error);
+            }
+        }
+
+        console.log("SearchEngine data loaded...")
+        console.log(searchEngine.getData());
 
         //Test for routes match
         const routesMatch = routes.map(route => {
@@ -51,38 +91,28 @@ import Complete from "./views/Complete.js";
         });
 
         //Looking for a match
-
         let match = routesMatch.find(routesMatch => routesMatch.isMatch);
 
         //If there is no match
         if (!match) {
             //Its going to default to the first index of the route("/" page")
+            console.log("No match found");
             match = {
                 route: routes[0],
                 isMatch: true,
             };
         }
 
+        const currentView = match.route.view();
+        const jsonURL = match.route.jsonURL;
+
         //Instancing the new view at the match routes.
-        const view = new (match.route.view())();
+        const view = new currentView(jsonURL);
 
         //This will inject the selected route HTML elements to the index.html #app id.
-        document.querySelector("#app").innerHTML = await view.getHTML();
+        //await view.getHTML();
 
-
-        // ✅ ADD THIS RIGHT AFTER YOU RENDER
-        const titles = {
-            "/welcome": "🌇 WELCOME",
-            "/apps": "📱 APPS & USAGE",
-            "/details": "🗒️ DETAILS",
-            "/salary": "💰 SALARY",
-            "/shifts": "📆 SHIFTS",
-            "/starting": "⚡️ STARTING YOUR SHIFT",
-            "/packing": "📦 PACKING",
-            "/delivering": "🚚 DELIVERING",
-            "/ending": "🏁 ENDING YOUR SHIFT",
-            "/complete": "🏅 WHAT'S NEXT?",
-        };
+        await view.getHTML();
 
         // Set the active nav link
         const setActiveNavLink = () => {
@@ -107,21 +137,36 @@ import Complete from "./views/Complete.js";
         }
 
         //Gets the location of a marked id section
-
         const sectionScrollLocation = (section) => {
-            const sectionElement = document.getElementById(section);
+            const appElement = document.getElementById('app');
+            const sectionElement = appElement.querySelector(`#${section}`);
 
             if (!sectionElement) {
-                console.log("Section not found:", section);
+                console.warn("Section not found:", section);
                 return;  // If the section is not found, do not attempt to scroll
             }
 
+            const header = document.querySelector('nav');
+            let headerHeight = 0;
 
-            //Scroll to section
-            const offset = -100;
-            const sectionLocation = sectionElement.getBoundingClientRect();
-            console.log("Scrolling to", sectionLocation.x, sectionLocation.y);
-            window.scrollTo({ top: sectionLocation.top + window.pageYOffset + offset, behavior: 'smooth' });
+            if (header) {
+                headerHeight = header.offsetHeight;
+            }
+
+            // Use a responsive buffer: 42% of header height on mobile, 15% on desktop
+            const computedStyle = window.getComputedStyle(header);
+            const isSticky = computedStyle.position === 'sticky';
+            let bufferFactor = isSticky ? 0.42 : -0.58;
+
+            const buffer = headerHeight * bufferFactor;
+
+            const sectionTop = sectionElement.getBoundingClientRect().top + window.scrollY;
+
+            sectionElement.focus();
+            console.log("Scrolling to", sectionTop);
+            window.scrollTo({ top: sectionTop - (headerHeight + buffer), behavior: 'smooth' });
+
+
 
             //Highlght animation
             const shake = [
@@ -144,13 +189,6 @@ import Complete from "./views/Complete.js";
 
 
             sectionElement.animate(shake, shakeDuration);
-        }
-
-
-        const currentTitle = titles[location.pathname] || "🌇 WELCOME";
-        const titleEl = document.getElementById("page-title");
-        if (titleEl) {
-            titleEl.textContent = currentTitle;
         }
 
         const linksContainer = document.getElementById("linksnav");
@@ -205,7 +243,6 @@ import Complete from "./views/Complete.js";
             }
 
             if (index+1 === 1) {
-                console.log("Startd!")
                 backButton.classList.add("inactive");
                 backButton.disabled = true;
             }
@@ -220,11 +257,12 @@ import Complete from "./views/Complete.js";
         pageIndicator();
 
         const section = getQueryData();
-        console.log("Section:", section);
-        if (section) {
-            sectionScrollLocation(section);
-        }
 
+        if (section) {
+            setTimeout(() => {
+                sectionScrollLocation(section);
+            }, 0);
+        }
     };
 
     //This here is listening to the popstate listener.

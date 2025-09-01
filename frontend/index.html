@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guide</title>
     <link rel="stylesheet" href="/static/css/index.css">
+    <link rel="icon" type="image" href="/static/images/burd_logo_small_square.png">
 </head>
 
 <body>
@@ -35,27 +36,29 @@
             </div>
 
             <div class="nav-body">
-                <form>
-                    <div class="search-container">
-                        <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/>
-                            <line x1="16.65" y1="16.65" x2="21" y2="21" stroke="currentColor" stroke-width="2"
-                                  stroke-linecap="round"/>
-                        </svg>
-                        <label for="search-input"></label>
-                        <input type="text" id="search-input" class="search-input" placeholder="Search here..."/>
-                    </div>
+                <form autocomplete="off">
+                    <!--<div class="input-container" id="input-container">-->
+                        <div class="search-block" id="search-block">
+                            <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/>
+                                <line x1="16.65" y1="16.65" x2="21" y2="21" stroke="currentColor" stroke-width="2"
+                                      stroke-linecap="round"/>
+                            </svg>
+                            <input type="text" id="search-input" class="search-input" placeholder="Search here..."/>
+                        </div>
+                    <!--</div>-->
                 </form>
                 <a href="/welcome" class="nav__link" data-link><span class="emoji">🌇</span> WELCOME</a>
                 <a href="/apps" class="nav__link" data-link><span class="emoji">📱</span> APPS & USAGE</a>
                 <a href="/details" class="nav__link" data-link><span class="emoji">🗒️</span> DETAILS</a>
-                <a href="/salary" class="nav__link" data-link><span class="emoji">💰</span> SALARY</a>
+                <a href="/pay" class="nav__link" data-link><span class="emoji">💰</span> PAY</a>
                 <a href="/shifts" class="nav__link" data-link><span class="emoji">📆</span> SHIFTS</a>
+                <a href="/bike" class="nav__link" data-link><span class="emoji">🚲</span> BIKE</a>
                 <a href="/starting" class="nav__link" data-link><span class="emoji">⚡️</span> STARTING YOUR SHIFT</a>
                 <a href="/packing" class="nav__link" data-link><span class="emoji">📦</span> PACKING</a>
                 <a href="/delivering" class="nav__link" data-link><span class="emoji">🚚</span> DELIVERING</a>
                 <a href="/ending" class="nav__link" data-link><span class="emoji">🏁</span> ENDING YOUR SHIFT</a>
-                <a href="/complete" class="nav__link" data-link><span class="emoji">🏅</span> WHAT'S NEXT?</a>
+                <a href="/complete" class="nav__link" data-link><span class="emoji">🚀</span> WHAT'S NEXT?</a>
             </div>
         </div>
     </nav>
@@ -66,15 +69,11 @@
         <span id="page-indicator"></span>
         <button id="next-button" onclick="routePagination(1)">Next</button>
     </div>
+    <script src="https://cdn.jsdelivr.net/npm/@leeoniya/ufuzzy/dist/uFuzzy.iife.min.js"></script>
     <script type="module" src="/static/js/index.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
-    <script>
-        document.querySelectorAll(".nav__link").forEach(link => {
-            link.addEventListener('click', () => {
-                document.getElementById('sidebar-active').checked = false;
-            });
-        });
-    </script>
+
+
 </div>
 </body>
 </html>

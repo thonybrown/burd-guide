@@ -1,4 +1,4 @@
-import AbstractView from "./AbstractView.js";
+import AbstractView from "../utils/AbstractDataFetcher.js";
 
 export default class extends AbstractView {
 

@@ -1,0 +1,44 @@
+{
+  "page": "💰 Pay",
+  "url": "pay",
+  "description": "Let’s first talk about when and how you’ll be paid",
+  "sections": [
+    {
+      "id": "salary",
+      "title": "💰SALARY",
+      "body": [
+        "The pay is calculated 140kr/h, however you earn based on the number of packages you deliver.",
+        "The **faster** you work, the **more** packages you will get, and the **more** you make!",
+        "You can check your salary from the [Burd Driver Portal](https://driver.burd.dk/salary)."
+      ]
+    },
+    {
+      "id": "beginners",
+      "title": "🆕BEGINNERS",
+      "body": [
+        "As a beginner, for the first months you will likely earn less, but don’t worry, as soon as you start working faster you will be able to earn more than 140kr/h. Depending on your pace, it can take from few shifts up to a month"
+      ]
+    },
+    {
+      "id": "paid-for-packing",
+      "title": "📦PAID FOR PACKING",
+      "body": [
+        "You will also get paid for packing at the meeting spot. You are being paid **14 seconds** per package, and the more packages you have, the more you will get paid for."
+      ]
+    },
+    {
+      "id": "extra-pay",
+      "title": "🥖EXTRA PAY",
+      "body": [
+        "You will earn extra when working on **Sundays** or **holidays**. On holidays, it’s usually 15kr/h extra."
+      ]
+    },
+    {
+      "id": "compensation",
+      "title": "🤝COMPENSATION",
+      "body": [
+        "If you had issues on your route, you can [Request Compensation](https://burddelivery.typeform.com/to/hUMPl1bO) via the [Burd Driver Portal](https://driver.burd.dk/salary). Issues can, for instance, be road work or address issues."
+      ]
+    }
+  ]
+}

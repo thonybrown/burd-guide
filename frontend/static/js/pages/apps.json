@@ -1,0 +1,38 @@
+{
+  "page": "📱 APPS & USAGE",
+  "url": "apps",
+  "description": "Here are the necessary apps that we use for our everyday work",
+  "sections": [
+    {
+      "id": "burd-driver",
+      "title": "📱BURD DRIVER",
+      "body": [
+        "**Burd Driver** app is used for **packing** and **delivering**. We will be talking about the usage later in this guide, however if you wish to jump straight to the usage you can click on the links below.",
+        "You can find the usage of the app here:",
+        "- [For Packing](/packing?section=app-usage-and-packing)",
+        "- [For Delivering](/delivering?section=app-usage-and-delivering)",
+        "[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/dk/app/burd-driver/id1491749213)",
+        "[![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=com.burd.delivery)"
+      ]
+    },
+    {
+      "id": "salto",
+      "title": "🔑SALTO",
+      "body": [
+        "Download the **Salto KS** app for **digital lock access** to our bike terminal. You will get the login details after introduction by messaging us that you would like to work.",
+        "(Todo, explain the process more in depth)",
+        "[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/dk/app/salto-ks/id620313998)",
+        "[![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=nl.moboa.myclay)"
+      ]
+    },
+    {
+      "id": "google-maps",
+      "title": "🗺️GOOGLE MAPS",
+      "body": [
+        "Use **Google Maps** for **navigation**. **Apple Maps is not supported** this time.",
+        "[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/dk/app/google-maps-transit-food/id585027354)",
+        "[![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=com.google.android.apps.maps)"
+      ]
+    }
+  ]
+}

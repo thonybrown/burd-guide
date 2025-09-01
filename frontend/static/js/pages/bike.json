@@ -1,0 +1,68 @@
+{
+  "page": "🚲 BIKE",
+  "url": "bike",
+  "description": "It’s time to get to know your bike—or should we say, your electric cargo tricycle 😎",
+  "sections": [
+    {
+      "id": "hot-dog-life",
+      "title": "⚙️BIKE CONTROLS",
+      "type": "carousel",
+      "items": [
+        {
+          "body": [
+            "Nice to **MEAT** you Mr. Frank Furter"
+          ]
+        },
+        {
+          "image": "/static/images/hot_dogs_chilling.gif",
+          "body": [
+            "Why did the hot dog go to the gym?",
+            "**To get a little bunned up.**"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exercises",
+      "title": "💪️CONFIDENCE",
+      "body": [
+        "The fastest way to get comfortable is to do 2 exercises in the parking lot with **speed 1**:",
+        "1. Drive back and forth, try out the brakes, brake lock, front light and how it turns. ",
+        "2. Do eights around the pillars. Try to get as close as possible to the pillars while thinking about the size of the bike. This is very effective since it trains your maneuvering senses quickly.",
+        "The rest will come with experience once you start working. 💪"
+
+      ]
+    },
+    {
+      "id": "important",
+      "title": "💡CHAIN ISSUES",
+      "body": [
+        "**Problem:** Second chain keeps coming off leaving no resistance to pedaling but still triggering the motor.",
+        "**Cause:** Vibration on the second chain caused by aggressive maneuvering or bumpy roads while pedaling with a higher gear.",
+        "**Solution:** Pedal slowly to a point where it barely triggers the motor on rough surfaces to avoid this issue. Using a lower gear also helps.",
+        "If the chain comes off, you can reattach it as shown in the picture, but it may get your hands dirty. Otherwise, please fill out the bike check form after your shift [here](https://burddelivery.typeform.com/Cargobike)."
+      ]
+
+    },
+    {
+      "id": "warning",
+      "title": "⚠️MANEUVERING",
+      "body": [
+        "* Not mandatory but highly recommended to wear a **helmet** for extra safety.",
+        "* Depending on your **package load**, you must beware of the **added weight** of your bike as this will affect your maneuvering.",
+        "* Perform **sharp turns** in **low speeds** to avoid the bike flipping over. Especially with the **added weight**.",
+        "* Watch out for **slippery roads** on rainy days when turning or applying brakes, especially on **wet cobblestone roads**. You must always take the **added weight** into account."
+      ]
+    },
+
+    {
+      "id": "warning",
+      "title": "⚠️TRAFFIC",
+      "body": [
+        "* Remember to always **follow traffic rules** as a cyclist. Beware of traffic, including **cars**, **pedestrians**, **pets**, **obstacles** and **roadworks**.",
+        "* Always use **hand signs** whenever **stopping** or **turning**, as most cyclists may not pay attention to blinkers. Using blinkers is not necessary, hand signs however are.",
+        "* When using hand signs, make sure to **fully stretch** out your arm to make your intentions clear to the other road users. The logo and the size of the cargo can be a distraction."
+      ]
+    }
+  ]
+}

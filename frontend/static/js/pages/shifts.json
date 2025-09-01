@@ -1,0 +1,54 @@
+{
+  "page": "📆 SHIFTS",
+  "url": "shifts",
+  "description": "Let’s talk about when you’ll be working",
+  "sections": [
+    {
+      "id": "meeting-times",
+      "title": "🕒MEETING TIMES",
+      "body": [
+        "**Mondays**: 18:40",
+        "**Tuesday** - **Friday**: 18:30",
+        "**Sundays**: 17:30"
+      ]
+    },
+    {
+      "id": "schedule",
+      "title": "📅SCHEDULE",
+      "body": [
+        "You're expected to work at least 1 shift per week, with a maximum of 4. Extra shifts can be requested through the [Driver Portal](https://driver.burd.dk/mynextshifts).",
+        "You get to choose your shifts, but once set, they’re fixed—so be sure to stick to your schedule and remember the meeting times."
+      ]
+    },
+    {
+      "id": "ending-time",
+      "title": "🌙ENDING TIME",
+      "body": [
+        "We are allowed to deliver until **22:30**, even if you still have packages left to deliver. We want to avoid causing any inconveniences to our customers.",
+        "It's best to keep in mind that the customer expects the delivery time to be between **18:00** - **22:00**",
+        "More about ending your shift can be found [here](/ending)."
+      ]
+    },
+    {
+      "id": "sick-days",
+      "title": "🤒SICK DAYS",
+      "body": [
+        "If you’re feeling unwell, it is important to let us know before 12:00 on the day that you can’t work by emailing [bud@burd.dk](mailto:bud@burd.dk). Don’t forget to notify us again when you’re ready to get back on the road!"
+      ]
+    },
+    {
+      "id": "insurance",
+      "title": "⚖️INSURANCE",
+      "body": [
+        "If you're employed under an employer contract, all work-related accidents will be covered by Burd Delivery ApS' statutory liability insurance."
+      ]
+    },
+    {
+      "id": "warning",
+      "title": "⚠️WARNING",
+      "body": [
+        "It is important to note that it is allowed to only have **1 no show per month**. More than that will put you into risk of getting fired."
+      ]
+    }
+  ]
+}

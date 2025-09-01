@@ -1,0 +1,69 @@
+{
+  "page": "📦 Packing",
+  "url": "packing",
+  "description": "Packing is a crucial part of the delivery process. Here's how to do it correctly",
+  "sections": [
+    {
+      "id": "package-placement",
+      "title": "📦PACKAGE PLACEMENT",
+      "body": [
+        "_(Todo)_"
+      ]
+    },
+    {
+      "id": "mobile-pay",
+      "title": "📲️MOBILE PAY",
+      "body": [
+        "**Mobile Pay** will be used to **receive tips** from the customers.",
+        "We will be talking about how to set it up later in this guide, however if you wish to jump straight to the instructions you can click here.",
+        "[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/dk/app/mobilepay/id624499138)",
+        "[![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=dk.danskebank.mobilepay)"
+      ]
+    },
+    {
+      "id": "package-placement2",
+      "title": "🪽WINGS ARE COOL",
+      "body": [
+        "_(Todo)_",
+        "_(Todo)_"
+      ]
+    },
+    {
+      "id": "package-placement3",
+      "title": "🚴🏼 BIKES GO FAST",
+      "body": [
+        "_(Todo)_",
+        "_(Todo)_",
+        "_(Todo)_"
+      ]
+    },
+    {
+      "id": "packing-tips-carousel",
+      "title": "🎠 PACKING TIPS CAROUSEL",
+      "type": "carousel",
+      "items": [
+        {
+          "image": "url_to_image_1.jpg",
+          "body": [
+            "Tip 1: Always double-check your package contents before sealing the box.",
+            "If you need help, reach out to our support team!"
+          ]
+        },
+        {
+          "image": "url_to_image_2.jpg",
+          "body": [
+            "Tip 2: Use bubble wrap for fragile items to ensure safety during transit.",
+            "This extra care will make sure your packages are secure."
+          ]
+        },
+        {
+          "image": "url_to_image_3.jpg",
+          "body": [
+            "Tip 3: Label each package with the destination address for quick sorting.",
+            "This saves time when you have multiple deliveries."
+          ]
+        }
+      ]
+    }
+  ]
+}

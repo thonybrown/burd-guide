@@ -1,0 +1,47 @@
+{
+  "page": "📦 PACKING",
+  "url": "packing",
+  "description": "Packing is a crucial part of the delivery process. Here's how to do it correctly 👇",
+  "sections": [
+    {
+      "id": "app-usage-and-packing",
+      "title": "📱APP USAGE AND PACKING",
+      "body": [
+        "* Walk to the entrance area to get an internet connection and wait for the cage number to appear. _(Todo: Where to find the spot to get internet connection)_",
+        "* Always choose the “FAST” scanner button from your cage number screen. You only have to do it once.",
+        "* Avoid scanned packages resetting by pressing “Done with scanning” right after you have scanned all the packages.",
+        "* _(Todo, I will be working on explaining the usage of the app with screenshots)_"
+      ]
+    },
+    {
+      "id": "keep-a-marker-with-you",
+      "title": "🖊️KEEP A MARKER WITH YOU",
+      "body": [
+        "This is optional, however, you will see everybody using it to mark their packages with stop numbers.",
+        "Here is what one of our bikers say: 🧍‍♂️ “A marker is a must, it makes the delivering process so much easier.”"
+      ]
+    },
+    {
+      "id": "package-placement",
+      "title": "📦PACKAGE PLACEMENT",
+      "body": [
+        "_(Todo)_"
+      ]
+    },
+    {
+      "id": "package-placement",
+      "title": "📦MULTIPLE PER STOP",
+      "body": [
+        "Most of the times you get multiple packages per stop, meaning that you might have more packages than the actual stops, which will also add up for you to earn more.",
+        "Just be mindful whether the packages are for the same person or not."
+      ]
+    },
+    {
+      "id": "support-team",
+      "title": "☎️SUPPORT TEAM",
+      "body": [
+        "If you are missing one of your packages or the package is damaged, the correct way is to call our support team at **54 54 37 20** so that they can remove the stop from your route."
+      ]
+    }
+  ]
+}
