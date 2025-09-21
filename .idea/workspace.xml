@@ -4,49 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="feat(routing): enable section query scroll across all pages&#10;&#10;-Added id attributes to all section elements to support query-based scrolling,&#10;-Section scroll/highlight logic now works across all routed pages,&#10;-Updated internal anchor links to use query-based section navigation.">
-      <change afterPath="$PROJECT_DIR$/frontend/static/images/burd_logo_small_square.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/images/hot_dog_chill.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/images/hot_dogs_chilling.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/images/luffy.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/DataFetcher.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/DataRenderer.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/apps.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/bike.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/complete.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/delivering.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/details.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/endingyourshift.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/packing.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/pay.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/shifts.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/startingyourshift.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/testcarousel.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/pages/welcome.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/searchengine/SearchEngine.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/searchengine/SearchRenderer.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/utils/ContentDataFetcher.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/static/js/utils/Utils.js" afterDir="false" />
+    <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="A lot of new changes">
+      <change afterPath="$PROJECT_DIR$/frontend/static/images/burd_guide_edit(1).png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/static/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/css/index.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/AbstractView.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/utils/AbstractDataFetcher.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Apps.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Apps.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Complete.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Complete.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Delivering.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Delivering.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Details.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Details.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/EndingYourShift.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/EndingYourShift.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Packing.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Packing.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Salary.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Salary.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Shifts.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Shifts.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/StartingYourShift.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/StartingYourShift.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Welcome.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Welcome.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/functions/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/functions/server.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/netlify.toml" beforeDir="false" afterPath="$PROJECT_DIR$/netlify.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/node_modules/.package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/pay.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/pay.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -98,38 +61,38 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Node.js.Apps.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.JSONView.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.Welcome.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.index.js.executor&quot;: &quot;Run&quot;,
-    &quot;Node.js.server.js.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;#1 on experimental/search-section-string-queries&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/thony/Documents/Web Projects/Guide/frontend/static/js/pages&quot;,
-    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_interpreter_path&quot;: &quot;/Users/thony/Library/Application Support/JetBrains/WebStorm2025.1/node/versions/22.14.0/bin/node&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "DefaultHtmlFileTemplate": "HTML File",
+    "JavaScript Debug.index.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Node.js.Apps.js.executor": "Run",
+    "Node.js.JSONView.js.executor": "Run",
+    "Node.js.Welcome.js.executor": "Run",
+    "Node.js.index.js.executor": "Run",
+    "Node.js.server.js.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "#1 on experimental/search-section-string-queries",
+    "last_opened_file_path": "/Users/thony/Documents/Web Projects/Guide/frontend/static/images",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_interpreter_path": "/Users/thony/Library/Application Support/JetBrains/WebStorm2025.1/node/versions/22.14.0/bin/node",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "ts.external.directory.path": "/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/frontend/static/js/pages" />
       <recent name="$PROJECT_DIR$/frontend/static/images" />
+      <recent name="$PROJECT_DIR$/frontend/static/js/pages" />
       <recent name="$PROJECT_DIR$/frontend/static/js/views" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -168,6 +131,8 @@
       <workItem from="1752703746346" duration="44824000" />
       <workItem from="1755398326624" duration="611000" />
       <workItem from="1755695166532" duration="1219000" />
+      <workItem from="1756738382549" duration="1739000" />
+      <workItem from="1758204531861" duration="18904000" />
     </task>
     <task id="LOCAL-00001" summary="init commit">
       <option name="closed" value="true" />
@@ -369,7 +334,15 @@
       <option name="project" value="LOCAL" />
       <updated>1747439078997</updated>
     </task>
-    <option name="localTasksCounter" value="26" />
+    <task id="LOCAL-00026" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1756738687643</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1756738687643</updated>
+    </task>
+    <option name="localTasksCounter" value="27" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -405,6 +378,7 @@
     <MESSAGE value="feat(ui): add download links, layout restyle, pagination, and confetti effect&#10;&#10;- Added download links in the app page section&#10;- Redesigned layout: updated navigation, buttons, and section styles&#10;- Implemented pagination with page count and current page indicator using existing routing&#10;- Added confetti animation effect on completion&#10;- fix: resolved issue preventing text copying and unnecessary page rerenders on click" />
     <MESSAGE value="feat(experimental): add styled search bar and section query scroll prototype&#10;&#10;Styled search bar UI (no functionality yet),&#10;Implemented basic query-based scroll-to-section system&#10;Example: ?section=extra-pay scrolls to #extra-pay card,&#10;Currently highlights with a shake effect,&#10;,&#10;Feature is experimental and only enabled on preview build,&#10;Will improve with timed animations and functional predictive searchbar later" />
     <MESSAGE value="feat(routing): enable section query scroll across all pages&#10;&#10;-Added id attributes to all section elements to support query-based scrolling,&#10;-Section scroll/highlight logic now works across all routed pages,&#10;-Updated internal anchor links to use query-based section navigation." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(routing): enable section query scroll across all pages&#10;&#10;-Added id attributes to all section elements to support query-based scrolling,&#10;-Section scroll/highlight logic now works across all routed pages,&#10;-Updated internal anchor links to use query-based section navigation." />
+    <MESSAGE value="A lot of new changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="A lot of new changes" />
   </component>
 </project>
