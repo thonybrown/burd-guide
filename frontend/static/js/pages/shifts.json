@@ -24,8 +24,7 @@
       "id": "ending-time",
       "title": "🌙ENDING TIME",
       "body": [
-        "We are allowed to deliver until **22:30**, even if you still have packages left to deliver. We want to avoid causing any inconveniences to our customers.",
-        "It's best to keep in mind that the customer expects the delivery time to be between **18:00** - **22:00**",
+        "We are allowed to deliver between **18:00 - 22:00**, even if you still have packages left to deliver. We want to avoid causing any inconveniences to our customers, as this is the timeframe they expect their package to get delivered.",
         "More about ending your shift can be found [here](/ending)."
       ]
     },
@@ -47,7 +46,8 @@
       "id": "warning",
       "title": "⚠️WARNING",
       "body": [
-        "It is important to note that it is allowed to only have **1 no show per month**. More than that will put you into risk of getting fired."
+        "It is important to note that it is allowed to only have **1 no show per month**. More than that will put you into risk of getting fired.",
+        "Same goes for not complying with the ending time while there are still packages left to deliver."
       ]
     }
   ]

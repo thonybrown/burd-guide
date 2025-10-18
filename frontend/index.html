@@ -11,8 +11,10 @@
 <body>
 <input type="checkbox" id="sidebar-active"/>
 <div class="page-wrapper">
-    <div class="links-container" id="linksnav">
 
+    <!-- LEFT COLUMN  -->
+
+    <div class="column" id="left">
         <div class="nav-header">
             <a class="logo-link" href="/"><img class="logo" src="/static/images/burd_guide_edit.png" alt="logo"
                                                height="50px"></a>
@@ -39,37 +41,52 @@
             </form>
         </div>
 
-        <div class="nav-body">
-            <a href="/welcome" class="nav__link" data-link><span class="emoji">🌇</span> WELCOME</a>
-            <a href="/apps" class="nav__link" data-link><span class="emoji">📱</span> APPS & USAGE</a>
-            <a href="/details" class="nav__link" data-link><span class="emoji">🗒️</span> DETAILS</a>
-            <a href="/pay" class="nav__link" data-link><span class="emoji">💰</span> PAY</a>
-            <a href="/shifts" class="nav__link" data-link><span class="emoji">📆</span> SHIFTS</a>
-            <a href="/bike" class="nav__link" data-link><span class="emoji">🚲</span> BIKE</a>
-            <a href="/starting" class="nav__link" data-link><span class="emoji">⚡️</span> STARTING YOUR SHIFT</a>
-            <a href="/packing" class="nav__link" data-link><span class="emoji">📦</span> PACKING</a>
-            <a href="/delivering" class="nav__link" data-link><span class="emoji">🚚</span> DELIVERING</a>
-            <a href="/ending" class="nav__link" data-link><span class="emoji">🏁</span> ENDING YOUR SHIFT</a>
-            <a href="/complete" class="nav__link" data-link><span class="emoji">🚀</span> WHAT'S NEXT?</a>
+            <div class="nav-body" id="navBody">
+                <a href="/welcome" class="nav__link" data-link><span class="emoji">🌇</span> WELCOME</a>
+                <a href="/apps" class="nav__link" data-link><span class="emoji">📱</span> APPS & USAGE</a>
+                <a href="/details" class="nav__link" data-link><span class="emoji">🗒️</span> DETAILS</a>
+                <a href="/pay" class="nav__link" data-link><span class="emoji">💰</span> PAY</a>
+                <a href="/shifts" class="nav__link" data-link><span class="emoji">📆</span> SHIFTS</a>
+                <a href="/bike" class="nav__link" data-link><span class="emoji">🚲</span> BIKE</a>
+                <a href="/starting" class="nav__link" data-link><span class="emoji">⚡️</span> STARTING YOUR SHIFT</a>
+                <a href="/packing" class="nav__link" data-link><span class="emoji">📦</span> PACKING</a>
+                <a href="/delivering" class="nav__link" data-link><span class="emoji">🚚</span> DELIVERING</a>
+                <a href="/ending" class="nav__link" data-link><span class="emoji">🏁</span> ENDING YOUR SHIFT</a>
+                <a href="/complete" class="nav__link" data-link><span class="emoji">🚀</span> WHAT'S NEXT?</a>
+            </div>
+        <div class="nav-footer">
+            <span> 🕊 Made by a biker <a href="https://thony.tech" target="_blank"  >Thony</a></span> for the Bikers
         </div>
     </div>
-    <nav class="nav">
-        <label for="sidebar-active" class="open-sidebar-button">
-            <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M4 6H20M4 12H20M4 18H20" stroke="#FFF" stroke-width="2" stroke-linecap="round"
-                      stroke-linejoin="round"/>
-            </svg>
-        </label>
-        <h1 id="page-title" class="nav-title"></h1>
-    </nav>
     <label id="overlay" for="sidebar-active"></label>
-    <div id="app">
-        <div class="bottom-navigation">
-            <button id="back-button" onclick="routePagination(-1)">Back</button>
-            <span id="page-indicator"></span>
-            <button id="next-button" onclick="routePagination(1)">Next</button>
+
+
+    <!-- RIGHT COLUMN  -->
+
+    <div class="column" id="right">
+        <nav class="nav-top">
+            <label for="sidebar-active" class="open-sidebar-button">
+                <svg width="32px" height="32px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6H20M4 12H20M4 18H20" stroke="#FFF" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                </svg>
+            </label>
+            <h1 id="page-title" class="nav-title"></h1>
+        </nav>
+
+        <div class="bottom" id="bottom">
+            <div id="app">
+                <span class="loader"></span>
+            </div>
+            <div class="bottom-navigation">
+                <button id="back-button" onclick="routePagination(-1)">Back</button>
+                <span id="page-indicator"></span>
+                <button id="next-button" onclick="routePagination(1)">Next</button>
+            </div>
         </div>
     </div>
+
+
 </div>
     <script src="https://cdn.jsdelivr.net/npm/@leeoniya/ufuzzy/dist/uFuzzy.iife.min.js"></script>
     <script type="module" src="/static/js/index.js"></script>

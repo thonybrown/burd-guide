@@ -79,6 +79,9 @@ export default class DataRenderer {
                 slideProgress.appendChild(span);
             });
 
+
+
+
             // Buttons
             const backButton = document.createElement('button');
             backButton.classList.add('back-button');
@@ -160,14 +163,15 @@ export default class DataRenderer {
 
 
         const writer = async () => {
+            let currentText = '';
             for (let i = 0; i < description.length; i++) {
-                const typewriterEl = document.createElement('span');
-                typewriterEl.classList.add('typewriter');
-                typewriterEl.textContent = description.charAt(i);
-                descriptionEl.insertBefore(typewriterEl, cursor);
+                currentText += description[i];
+                descriptionEl.textContent = currentText;
+                descriptionEl.appendChild(cursor);
                 await this.sleep(15);
             }
         };
+
         writer();
 
         data.sections.forEach(section => {

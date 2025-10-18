@@ -3,15 +3,17 @@ import SearchRenderer from "./searchengine/SearchRenderer.js";
 import DataRenderer from "./DataRenderer.js";
 
 //Avoid reloading the actual page when navigating by using HistoryAPI
+    //const pageWindow = document.getElementsByClassName("page-wrapper")[0];
+
     const navigateURL = url => {
         const targetPath = new URL(url, location.origin).pathname;
         const currentPath = location.pathname;
+        const pageWindow = document.getElementById("bottom");
 
         if (targetPath !== currentPath) {
             history.pushState(null, null, url);
             router().then(() => {
-                window.scrollTo(0, 0)
-                //window.scrollTo({ top: 0, behavior: 'smooth' });
+                pageWindow.scrollTo(0, 0);
                 document.getElementById('sidebar-active').checked = false;
             });
         }
@@ -114,14 +116,15 @@ import DataRenderer from "./DataRenderer.js";
 
         await view.getHTML();
 
-        // Set the active nav link
+        // Set the active nav-top link
         const setActiveNavLink = () => {
             //Checks for current path location and also to treat "/" as "/welcome"
             let currentPath = location.pathname === "/" ? "/welcome" : location.pathname;
 
-            //Goes through each nav a to check the match and set it either active or inactive
-            document.querySelectorAll("nav a").forEach(link => {
+            //Goes through each nav-top a to check the match and set it either active or inactive
+            document.querySelectorAll(".nav-body a").forEach(link => {
                 if (link.getAttribute("href") === currentPath) {
+                    console.log(link.getAttribute("href"));
                     link.classList.add("active");
                 } else {
                     link.classList.remove("active");
@@ -138,7 +141,7 @@ import DataRenderer from "./DataRenderer.js";
 
         //Gets the location of a marked id section
         const sectionScrollLocation = (section) => {
-            const appElement = document.getElementById('app');
+            const appElement = document.getElementById("bottom");
             const sectionElement = appElement.querySelector(`#${section}`);
 
             if (!sectionElement) {
@@ -146,17 +149,14 @@ import DataRenderer from "./DataRenderer.js";
                 return;  // If the section is not found, do not attempt to scroll
             }
 
-            const header = document.querySelector('nav');
+            const header = document.querySelector('.nav-top');
             let headerHeight = 0;
 
             if (header) {
                 headerHeight = header.offsetHeight;
             }
 
-            // Use a responsive buffer: 42% of header height on mobile, 15% on desktop
-            const computedStyle = window.getComputedStyle(header);
-            const isSticky = computedStyle.position === 'sticky';
-            let bufferFactor = isSticky ? 0.42 : -0.58;
+            let bufferFactor = 0.50;
 
             const buffer = headerHeight * bufferFactor;
 
@@ -164,7 +164,7 @@ import DataRenderer from "./DataRenderer.js";
 
             sectionElement.focus();
             console.log("Scrolling to", sectionTop);
-            window.scrollTo({ top: sectionTop - (headerHeight + buffer), behavior: 'smooth' });
+            appElement.scrollTo({ top: sectionTop - (headerHeight + buffer), behavior: 'smooth' });
 
 
 
@@ -191,9 +191,6 @@ import DataRenderer from "./DataRenderer.js";
             sectionElement.animate(shake, shakeDuration);
         }
 
-        const linksContainer = document.getElementById("linksnav");
-        linksContainer.scrollTo(0,0)
-
         //Defines the current path and treates "/" path as "/welcome"
         const currentPath = location.pathname === "/" ? "/welcome" : location.pathname;
         //Here it is going to find the index of the current path.
@@ -218,23 +215,29 @@ import DataRenderer from "./DataRenderer.js";
             }
         };
 
-        const pageIndicator = () => {
+        function fireConfettiOnElement(element) {
+            const rect = element.getBoundingClientRect();
 
+            const x = (rect.left + rect.right) / 2 / window.innerWidth;
+
+            confetti({
+                particleCount: 100,
+                spread: 70,
+                origin: { x, y: 0.99 }
+            });
+        }
+
+        const pageIndicator = () => {
             document.getElementById("page-indicator").textContent = `${index+1}/${totalPages}`;
             const backButton = document.getElementById("back-button");
             const nextButton = document.getElementById("next-button");
 
             if (index+1 === totalPages) {
-                console.log("Ended!")
 
                 nextButton.classList.add("inactive");
                 nextButton.disabled = true;
 
-                confetti({
-                    particleCount: 100,
-                    spread: 70,
-                    origin: { y: 0.99 },
-                });
+                fireConfettiOnElement(document.getElementById('right'))
 
             }
             else {

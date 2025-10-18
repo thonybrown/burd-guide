@@ -131,12 +131,15 @@ export default class SearchRenderer {
             const queryURL = '/' + url + '?section=' + sectionId;
 
             html +=
-                `<a href="${queryURL}" id="${sectionId}"> 
-                     <h2>${page}</h2>
-                     ${Utils.title(title)}
-                     <p>${Utils.text(text)}</p>
-                 </a>
                 `
+                <div class="content">
+                    <a href="${queryURL}" id="${sectionId}"> 
+                    <h2 class="page-name">@ ➡ ${page}</h2>
+                       ${Utils.title(title)}
+                       <div class="content-text">${Utils.text(text)}</div>
+                    </a>
+                </div>   
+`
         });
 
         searchResults.innerHTML = html;
