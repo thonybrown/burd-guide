@@ -6,13 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="A lot of new changes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/static/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/css/index.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/complete.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/complete.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/delivering.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/delivering.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/endingyourshift.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/endingyourshift.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/packing.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/packing.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -142,7 +136,7 @@
       <workItem from="1760824197768" duration="8307000" />
       <workItem from="1761287586726" duration="2021000" />
       <workItem from="1762209289756" duration="5668000" />
-      <workItem from="1762344686221" duration="18225000" />
+      <workItem from="1762344686221" duration="18725000" />
     </task>
     <task id="LOCAL-00001" summary="init commit">
       <option name="closed" value="true" />
@@ -400,7 +394,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760762078081</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1762453658334</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1762453658334</updated>
+    </task>
+    <option name="localTasksCounter" value="34" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

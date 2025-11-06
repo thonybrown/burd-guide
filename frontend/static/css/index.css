@@ -701,7 +701,8 @@ nav svg{
         left: 0;
         right: 0;
         bottom: 0;
-        max-height: 87.5vh;
+        min-height: 87.5vh;
+        height: 87.5vh;
         overflow: hidden;
 
         top: -200%;
@@ -727,7 +728,7 @@ nav svg{
     }
 
     .hamburger span {
-        height: 4px;
+        height: 3.5px;
         width: 100%;
         background-color: white;
         border-radius: 50px;
@@ -816,7 +817,6 @@ nav svg{
     }
 
     #app {
-        padding: 2em;
         line-height: 1.5;
         overflow: hidden;
         margin-left: 0;
