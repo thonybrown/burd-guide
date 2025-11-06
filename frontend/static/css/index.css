@@ -689,6 +689,106 @@ nav svg{
 
 @media(max-width: 850px){
 
+    .page-wrapper {
+        position: static;
+    }
+
+    #left {
+        position: fixed;
+        z-index: 99;
+        max-width: unset;
+        width: unset;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        max-height: 87.5vh;
+        overflow: hidden;
+
+        top: -200%;
+        opacity: 0;
+
+        align-items: center;
+        text-align: center;
+
+        transition: opacity .2s ease;
+
+    }
+
+    #left.active {
+        top: unset;
+        opacity: 1;
+    }
+
+    .hamburger {
+        height: 30px;
+        width: 30px;
+        margin-right: auto;
+        position: relative;
+    }
+
+    .hamburger span {
+        height: 4px;
+        width: 100%;
+        background-color: white;
+        border-radius: 50px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        transition: .3s ease;
+    }
+
+    /*Normal layout*/
+    .hamburger span:nth-child(1) {
+        top: 25%;
+    }
+
+    .hamburger span:nth-child(3) {
+        top: 75%;
+    }
+
+    /*Cross layout*/
+    .hamburger.active span:nth-child(1) {
+        top: 50%;
+        transform: translate(-50%, -50%) rotate(45deg);
+    }
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger.active span:nth-child(3) {
+        top: 50%;
+        transform: translate(-50%, -50%) rotate(-45deg);
+    }
+
+
+    .nav-body {
+        text-align: center;
+    }
+
+    .search-results .content{
+        text-align: left !important;
+    }
+
+
+    #right {
+        width: 100vw;
+    }
+
+    .nav-top {
+        height: 70px;
+        margin-left: 0.5em;
+    }
+
+    .open-sidebar-button, .close-sidebar-button {
+        display: flex;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    #sidebar-active:checked ~ #left {
+        display: none;
+    }
+
     .carousel-slide {
         flex-direction: column;
         justify-content: space-between;
@@ -715,86 +815,6 @@ nav svg{
         width: auto;
     }
 
-    .nav-top {
-        position: sticky;
-        top: 0;
-        z-index: 997;
-    }
-    .nav-title {
-        display: block;
-    }
-
-    .nav-footer {
-        display: block;
-    }
-
-    .nav-header {
-        position: sticky;
-        top: 0;
-        background-color: var(--color-1); /* ensure sticky doesn't cause transparency */
-        z-index: 10;
-        padding: 1rem;
-    }
-
-
-
-    .nav-side {
-        grid-area: sidebar;
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-        height: 100%;
-        background-color: var(--color-1);
-        border-radius: 16px;
-        overflow-y: auto;
-    }
-
-
-    .nav-side::-webkit-scrollbar {
-        display: none; /* Chrome, Safari, Opera */
-    }
-
-    .open-sidebar-button, .close-sidebar-button{
-        display: flex;
-        box-sizing: border-box;
-        padding: 20px;
-    }
-
-    .close-sidebar-button {
-        padding-top: 38px;
-    }
-
-    #sidebar-active:checked ~ .page-wrapper .nav-side{
-        left: 0;
-    }
-    #sidebar-active:checked ~ .page-wrapper #overlay {
-        height: 100%;
-        width: 100%;
-        display: block;
-        position: fixed;
-        top: 0;
-        left: 0;
-        z-index: 995;
-        background-color: rgba(0, 0, 0, 0.09);
-    }
-
-    #sidebar-active:checked ~ .page-wrapper {
-        overflow: hidden;
-        position: fixed;
-    }
-
-    #sidebar-active:checked ~ .page-wrapper #app {
-        filter: blur(3px);
-    }
-
-    .app-container {
-        grid-area: main;
-
-        flex: 1 1 auto;
-        overflow: auto;
-        z-index: 996;
-    }
-
     #app {
         padding: 2em;
         line-height: 1.5;
@@ -802,12 +822,6 @@ nav svg{
         margin-left: 0;
         margin-right: 0;
         z-index: 996;
-    }
-
-    #page-title, .bottom-navigation {
-        position: absolute; /* Position relative to its nearest positioned ancestor */
-        left: 50%;          /* Move it to the center horizontally */
-        transform: translateX(-50%); /* Adjust so it's truly centered */
     }
 
 

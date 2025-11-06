@@ -6,11 +6,21 @@
     {
       "id": "app-usage-and-packing",
       "title": "📱APP USAGE AND PACKING",
-      "body": [
-        "* Walk to the entrance area to get an internet connection and wait for the cage number to appear. _(Todo: Where to find the spot to get internet connection)_",
-        "* Always choose the “FAST” scanner button from your cage number screen. You only have to do it once.",
-        "* Avoid scanned packages resetting by pressing “Done with scanning” right after you have scanned all the packages.",
-        "* _(Todo, I will be working on explaining the usage of the app with screenshots)_"
+      "type": "carousel",
+      "items": [
+        {
+          "body": [
+            "Walk to the entrance area to get an internet connection and wait for the cage number to appear.",
+            "_(Todo: Where to find the spot to get internet connection)_",
+            "_(Todo, Explain usage of the app with screenshots)_"
+          ]
+        },
+        {
+          "image": "/static/images/hot_dogs_chilling.gif",
+          "body": [
+            "Avoid scanned packages resetting by pressing “Done with scanning” right after you have scanned all the packages."
+          ]
+        }
       ]
     },
     {

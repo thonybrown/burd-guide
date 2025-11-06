@@ -6,11 +6,30 @@
     {
       "id": "app-usage-and-delivering",
       "title": "📱APP USAGE AND DELIVERING",
-      "body": [
-        "Press start your trip, and click on the navigation icon [🛩️] to automatically have the address set in the **Google Maps**.",
-        "Always deliver the packages within the given order.",
-        "If you **have delivered** the package but **forgot to scan it**, you can scan it manually by pressing the [✓] button on the top right corner.",
-        "_(Todo, Explain usage of the app with screenshots)_"
+      "type": "carousel",
+      "items": [
+        {
+          "body": [
+            "Press start your trip, and click on the navigation icon [🛩️] to automatically have the address set in the **Google Maps**.",
+            "_(Todo, Explain usage of the app with screenshots)_"
+          ]
+        },
+        {
+          "body": [
+            "Always deliver the packages within the given order."
+          ]
+        },
+        {
+          "body": [
+            "If you **have delivered** the package but **forgot to scan it**, you can scan it manually by pressing the [✓] button on the top right corner."
+          ]
+        },
+        {
+          "image": "/static/images/hot_dogs_chilling.gif",
+          "body": [
+            "_(Todo, Explain usage of the app with screenshots)_"
+          ]
+        }
       ]
     },
     {
@@ -24,7 +43,7 @@
       "id": "issues-with-the-address",
       "title": "🏘️ISSUES WITH THE ADDRESS(remove)",
       "body": [
-        "If the address is wrong, you should spend no more than 5 minutes extra to deliver the package to the actual address. If more time than that is necessary, choose the option that you cannot find the address."
+        "If the address is wrong, you should spend no more than 2 minutes extra to deliver the package to the actual address. If more time than that is necessary, choose the option that you cannot find the address."
       ]
     },
     {
@@ -72,7 +91,6 @@
       "title": "💡️POTENTIAL ISSUES ",
       "body": [
         "Here you can read how to find solutions to potential issues during your shift.",
-        "Stay respectful and always take photos of each of the happening scenarios for easier explanation.",
         "* **Missing or damaged package:**  ",
         "* **Wine bottle broke:**  ",
         "* **Bike stopped working:**  ",

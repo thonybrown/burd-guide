@@ -215,6 +215,7 @@ import DataRenderer from "./DataRenderer.js";
             }
         };
 
+
         function fireConfettiOnElement(element) {
             const rect = element.getBoundingClientRect();
 
@@ -254,6 +255,19 @@ import DataRenderer from "./DataRenderer.js";
                 backButton.classList.remove("inactive");
             }
         }
+
+        //Hamburger menu
+
+        const hamburger = document.querySelector(".hamburger");
+
+        const menu = document.getElementById("left");
+
+        hamburger.addEventListener("click", () => {
+
+            hamburger.classList.toggle("active");
+            menu.classList.toggle("active");
+
+        });
 
 
         setActiveNavLink();
