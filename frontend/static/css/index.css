@@ -701,8 +701,7 @@ nav svg{
         left: 0;
         right: 0;
         bottom: 0;
-        min-height: 87.5vh;
-        height: 87.5vh;
+        max-height: calc(100vh - 93px);
         overflow: hidden;
 
         top: -200%;
