@@ -6,6 +6,7 @@ import DataRenderer from "./DataRenderer.js";
     //const pageWindow = document.getElementsByClassName("page-wrapper")[0];
 
     const menu = document.getElementById("left");
+    const hamburger = document.querySelector(".hamburger");
     const navigateURL = url => {
         const targetPath = new URL(url, location.origin).pathname;
         const currentPath = location.pathname;
@@ -258,8 +259,6 @@ import DataRenderer from "./DataRenderer.js";
         }
 
         //Hamburger menu
-
-        const hamburger = document.querySelector(".hamburger");
 
         hamburger.addEventListener("click", () => {
 
