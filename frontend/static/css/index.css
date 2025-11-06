@@ -696,6 +696,10 @@ nav svg{
 
 @media(max-width: 850px){
 
+    .loader {
+        margin: 25% 45%;
+    }
+
     html, body {
         height: 100%;
         min-height: 100%;
