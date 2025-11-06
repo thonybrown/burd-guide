@@ -5,6 +5,7 @@ import DataRenderer from "./DataRenderer.js";
 //Avoid reloading the actual page when navigating by using HistoryAPI
     //const pageWindow = document.getElementsByClassName("page-wrapper")[0];
 
+    const menu = document.getElementById("left");
     const navigateURL = url => {
         const targetPath = new URL(url, location.origin).pathname;
         const currentPath = location.pathname;
@@ -14,7 +15,7 @@ import DataRenderer from "./DataRenderer.js";
             history.pushState(null, null, url);
             router().then(() => {
                 pageWindow.scrollTo(0, 0);
-                document.getElementById('sidebar-active').checked = false;
+                menu.classList.toggle("active");
             });
         }
     }
@@ -259,8 +260,6 @@ import DataRenderer from "./DataRenderer.js";
         //Hamburger menu
 
         const hamburger = document.querySelector(".hamburger");
-
-        const menu = document.getElementById("left");
 
         hamburger.addEventListener("click", () => {
 
