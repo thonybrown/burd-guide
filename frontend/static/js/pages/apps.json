@@ -18,7 +18,7 @@
       "id": "salto",
       "title": "🔑SALTO",
       "body": [
-        "Download the **Salto KS** app for **digital lock access** to our bike terminal. You will get the login details after introduction by messaging us that you would like to work.",
+        "Download the **Salto KS** app for **digital lock access** to our bike hub. You will get the login details after introduction by messaging us that you would like to work.",
         "(Todo, explain the process more in depth)",
         "<div style=\"display: flex; gap: 10px; align-items: center;\">\n <a href=\"https://apps.apple.com/dk/app/salto-ks/id620313998\" target=\"_blank\">\n                    <img src=\"https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg\" alt=\"Download on the App Store\" height=\"40\">\n                  </a>\n <a href=\"https://play.google.com/store/apps/details?id=nl.moboa.myclay\" target=\"_blank\">\n                    <img src=\"https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png\" alt=\"Get it on Google Play\" height=\"60\">\n                  </a>\n                </div>"
       ]

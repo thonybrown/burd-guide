@@ -6,7 +6,10 @@
   <component name="ChangeListManager">
     <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="A lot of new changes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/css/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/apps.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/apps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/details.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/details.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/endingyourshift.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/endingyourshift.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/startingyourshift.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/startingyourshift.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -136,15 +139,7 @@
       <workItem from="1760824197768" duration="8307000" />
       <workItem from="1761287586726" duration="2021000" />
       <workItem from="1762209289756" duration="5668000" />
-      <workItem from="1762344686221" duration="24872000" />
-    </task>
-    <task id="LOCAL-00002" summary="init commit">
-      <option name="closed" value="true" />
-      <created>1745326382049</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1745326382049</updated>
+      <workItem from="1762344686221" duration="27928000" />
     </task>
     <task id="LOCAL-00003" summary="Fixed the outdated Express path that caused the app to crash">
       <option name="closed" value="true" />
@@ -530,7 +525,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762466977638</updated>
     </task>
-    <option name="localTasksCounter" value="51" />
+    <task id="LOCAL-00051" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1762467122752</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1762467122752</updated>
+    </task>
+    <option name="localTasksCounter" value="52" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
