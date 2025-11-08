@@ -35,13 +35,13 @@ const navigateURL = async url => {
     const targetPath = new URL(url, location.origin).pathname;
     const currentPath = location.pathname;
     const pageWindow = document.getElementById("bottom");
+    closeMenu();
 
     if (targetPath !== currentPath) {
         history.pushState(null, null, url);
 
         await router(); // assuming router() returns a Promise
         pageWindow.scrollTo(0, 0);
-        closeMenu();
     }
 };
 

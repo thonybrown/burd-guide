@@ -4,12 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="A lot of new changes">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/apps.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/apps.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/details.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/details.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/endingyourshift.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/endingyourshift.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/startingyourshift.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/startingyourshift.json" afterDir="false" />
+    <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="Changes in content">
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/index.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -139,15 +135,7 @@
       <workItem from="1760824197768" duration="8307000" />
       <workItem from="1761287586726" duration="2021000" />
       <workItem from="1762209289756" duration="5668000" />
-      <workItem from="1762344686221" duration="27928000" />
-    </task>
-    <task id="LOCAL-00003" summary="Fixed the outdated Express path that caused the app to crash">
-      <option name="closed" value="true" />
-      <created>1745327473686</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1745327473686</updated>
+      <workItem from="1762344686221" duration="28596000" />
     </task>
     <task id="LOCAL-00004" summary="Fixed the outdated Express path that caused the app to crash">
       <option name="closed" value="true" />
@@ -533,7 +521,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762467122752</updated>
     </task>
-    <option name="localTasksCounter" value="52" />
+    <task id="LOCAL-00052" summary="Changes in content">
+      <option name="closed" value="true" />
+      <created>1762586490351</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1762586490351</updated>
+    </task>
+    <option name="localTasksCounter" value="53" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -570,6 +566,7 @@
     <MESSAGE value="feat(experimental): add styled search bar and section query scroll prototype&#10;&#10;Styled search bar UI (no functionality yet),&#10;Implemented basic query-based scroll-to-section system&#10;Example: ?section=extra-pay scrolls to #extra-pay card,&#10;Currently highlights with a shake effect,&#10;,&#10;Feature is experimental and only enabled on preview build,&#10;Will improve with timed animations and functional predictive searchbar later" />
     <MESSAGE value="feat(routing): enable section query scroll across all pages&#10;&#10;-Added id attributes to all section elements to support query-based scrolling,&#10;-Section scroll/highlight logic now works across all routed pages,&#10;-Updated internal anchor links to use query-based section navigation." />
     <MESSAGE value="A lot of new changes" />
-    <option name="LAST_COMMIT_MESSAGE" value="A lot of new changes" />
+    <MESSAGE value="Changes in content" />
+    <option name="LAST_COMMIT_MESSAGE" value="Changes in content" />
   </component>
 </project>
