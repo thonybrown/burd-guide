@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="Few urgent fixes on page rendering and loading">
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/DataRenderer.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/DataRenderer.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/static/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/index.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -135,15 +136,7 @@
       <workItem from="1760824197768" duration="8307000" />
       <workItem from="1761287586726" duration="2021000" />
       <workItem from="1762209289756" duration="5668000" />
-      <workItem from="1762344686221" duration="30301000" />
-    </task>
-    <task id="LOCAL-00007" summary="Fixed the open-sidebar-button to be aligned with the navbar.">
-      <option name="closed" value="true" />
-      <created>1745413477779</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1745413477779</updated>
+      <workItem from="1762344686221" duration="31025000" />
     </task>
     <task id="LOCAL-00008" summary="Fixed the open-sidebar-button to be aligned with the navbar.">
       <option name="closed" value="true" />
@@ -529,7 +522,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762594068910</updated>
     </task>
-    <option name="localTasksCounter" value="56" />
+    <task id="LOCAL-00056" summary="Few urgent fixes on page rendering and loading">
+      <option name="closed" value="true" />
+      <created>1762594220663</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1762594220664</updated>
+    </task>
+    <option name="localTasksCounter" value="57" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

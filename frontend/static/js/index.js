@@ -9,6 +9,7 @@ const menu = document.getElementById("left");
 const app = document.getElementById("app");
 const hamburger = document.querySelector(".hamburger");
 
+// Set the active nav-top link
 
 function openMenu() {
     menu.classList.add("active");
@@ -32,21 +33,40 @@ function toggleMenu() {
 // Attach only once
 hamburger.addEventListener("click", toggleMenu);
 
-const navigateURL = async url => {
+const navigateURL = async (url) => {
     const targetPath = new URL(url, location.origin).pathname;
     const currentPath = location.pathname;
     const pageWindow = document.getElementById("bottom");
 
+    // Only navigate if the target is different
     if (targetPath !== currentPath) {
-        const loader = document.createElement("span")
+        // Add loader
+        const loader = document.createElement("span");
         loader.className = "loader";
+        app.replaceChildren(loader);
+
+        // Update history and close menu
         history.pushState(null, null, url);
         closeMenu();
-        app.replaceChildren(loader);
-        await router(); // assuming router() returns a Promise
+
+        // Wait for route to load
+        await router();
+
+        // Scroll to top
         pageWindow.scrollTo(0, 0);
+
+        // Update active nav link
+        const activePath = location.pathname === "/" ? "/welcome" : location.pathname;
+        document.querySelectorAll(".nav-body a").forEach(link => {
+            if (link.getAttribute("href") === activePath) {
+                link.classList.add("active");
+            } else {
+                link.classList.remove("active");
+            }
+        });
     }
 };
+
 
 
 //Im using async function here for the routes in case i need to request for a route
@@ -144,23 +164,6 @@ const router = async () => {
     //await view.getHTML();
 
     await view.getHTML();
-
-    // Set the active nav-top link
-    const setActiveNavLink = () => {
-        //Checks for current path location and also to treat "/" as "/welcome"
-        let currentPath = location.pathname === "/" ? "/welcome" : location.pathname;
-
-        //Goes through each nav-top a to check the match and set it either active or inactive
-        document.querySelectorAll(".nav-body a").forEach(link => {
-            if (link.getAttribute("href") === currentPath) {
-                console.log(link.getAttribute("href"));
-                link.classList.add("active");
-            } else {
-                link.classList.remove("active");
-            }
-        });
-    };
-
 
     //Gets the section value of the specific query of the page
     const getQueryData = () => {
@@ -281,9 +284,6 @@ const router = async () => {
             backButton.classList.remove("inactive");
         }
     }
-
-
-    setActiveNavLink();
     pageIndicator();
 
     const section = getQueryData();
