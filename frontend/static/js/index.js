@@ -6,6 +6,7 @@ import DataRenderer from "./DataRenderer.js";
 //const pageWindow = document.getElementsByClassName("page-wrapper")[0];
 
 const menu = document.getElementById("left");
+const app = document.getElementById("app");
 const hamburger = document.querySelector(".hamburger");
 
 
@@ -37,9 +38,11 @@ const navigateURL = async url => {
     const pageWindow = document.getElementById("bottom");
 
     if (targetPath !== currentPath) {
+        const loader = document.createElement("span")
+        loader.className = "loader";
         history.pushState(null, null, url);
         closeMenu();
-
+        app.replaceChildren(loader);
         await router(); // assuming router() returns a Promise
         pageWindow.scrollTo(0, 0);
     }

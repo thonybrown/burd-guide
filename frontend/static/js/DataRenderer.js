@@ -147,7 +147,7 @@ export default class DataRenderer {
         this.setTitle(data.page);
 
         const container = document.querySelector(targetSelector);
-        container.innerHTML = '';
+        container.replaceChildren();
         const descriptionEl = document.createElement('section');
         descriptionEl.classList.add('description');
         container.appendChild(descriptionEl);
@@ -180,7 +180,6 @@ export default class DataRenderer {
             const sectionEl = renderFn(section);
             container.appendChild(sectionEl);
         });
-
         return container;
     }
 }
