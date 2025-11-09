@@ -832,10 +832,10 @@ nav svg{
         margin-left: 0;
         margin-right: 0;
         z-index: 996;
-        padding: 0;
+        padding: 1.75rem;
     }
     .bottom {
-        padding: 1.75rem;
+        padding: 0;
     }
 
 
