@@ -36,7 +36,11 @@ export default class Utils {
         const emoji = this.getGraphemeCluster(string);
         const title = string.slice(emoji.length);
         const emojiSpan = emoji ? `<span class="emoji">${emoji}</span>` : '';
-        return `<h2>${emojiSpan}${title}</h2>`;
+
+        const titleEl = document.createElement('h2');
+        titleEl.innerHTML = `${emojiSpan}${title}`;
+
+        return titleEl;
     }
 
     static text(string) {
@@ -45,7 +49,12 @@ export default class Utils {
         if (markdownCache.has(string)) return markdownCache.get(string);
 
         const html = marked(string);
-        markdownCache.set(string, html);
-        return html;
+
+        const bodyEl = document.createElement('div');
+        bodyEl.innerHTML = html;
+
+        markdownCache.set(string, bodyEl);
+
+        return bodyEl;
     }
 }

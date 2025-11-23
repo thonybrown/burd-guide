@@ -433,7 +433,7 @@ section .slide img {
     min-width: 250px;
 }
 
-.slide-image {
+.section-image {
     flex: 1;
     min-width: 250px;
     display: flex;
@@ -442,7 +442,7 @@ section .slide img {
     border-radius: 16px;
 }
 
-.slide-image img {
+.section-image img {
     max-width: 100%;
     height: auto;
     border-radius: 16px;
@@ -808,7 +808,7 @@ nav svg{
     }
 
     .slide-text,
-    .slide-image {
+    .section-image {
         flex: 1;
         display: flex;
         align-items: flex-start;    /* vertical centering */
@@ -821,7 +821,7 @@ nav svg{
         text-align: left;
     }
 
-    .slide-image img {
+    .section-image img {
         max-height: 100%;
         width: auto;
     }

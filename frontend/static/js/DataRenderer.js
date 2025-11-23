@@ -15,26 +15,45 @@ export default class DataRenderer {
     renderStrategies = {
 
         default: (section) => {
-            const sectionEl = document.createElement('section');
-            sectionEl.id = section.id; sectionEl.setAttribute('tabindex', -1);
+            const titleEl = Utils.title(section.title);
+            const bodyEl = Utils.text(section.body.join('\n\n'));
 
-            sectionEl.innerHTML = `
-            
-            ${Utils.title(section.title)}
-            ${Utils.text(section.body.join('\n\n'))}
-            
-            `;
+            const sectionEl = document.createElement('section');
+            sectionEl.id = section.id;
+            sectionEl.setAttribute('tabindex', -1);
+
+            // Append title and body first
+            sectionEl.appendChild(titleEl);
+            sectionEl.appendChild(bodyEl);
+
+            // Only add image if it exists
+            if (section.image) {
+                const imageDiv = document.createElement('div');
+                imageDiv.className = 'section-image';
+
+                const img = document.createElement('img');
+                img.src = section.image;
+
+                imageDiv.appendChild(img);
+                sectionEl.appendChild(imageDiv);
+            }
+
             return sectionEl;
         },
 
+
         carousel: (section) => {
+
             let currentSlideIndex = 0;
             const totalSlideIndex = section.items.length;
 
             const sectionEl = document.createElement('section');
-            sectionEl.innerHTML = Utils.title(section.title);
             sectionEl.id = section.id;
             sectionEl.setAttribute("tabindex",-1)
+
+            const titleEl = Utils.title(section.title);
+            sectionEl.appendChild(titleEl);
+
 
             // Carousel container
             const slide = document.createElement('div');
@@ -53,7 +72,10 @@ export default class DataRenderer {
 
                 const textDiv = document.createElement('div');
                 textDiv.className = 'slide-text';
-                textDiv.innerHTML = Utils.text(item.body.join('\n\n'));
+
+                const bodyEl = Utils.text(item.body.join('\n\n'));
+
+                textDiv.appendChild(bodyEl);
                 slideItem.appendChild(textDiv);
 
                 if (item.image) {

@@ -49,6 +49,7 @@
     {
       "id": "location-image",
       "title": "📷LOCATION IMAGE(remove)",
+      "image": "/static/images/hot_dogs_chilling.gif",
       "body": [
         "After delivering a package, you have to take a picture of the **location** — either the apartment door or the building, but not the package. Make sure that the customer is not in the picture.",
         "Remember that the **customer** and the **shop** will be **able to see the image** you took. It is a proof for you as a delivery driver that you have been to that location."
