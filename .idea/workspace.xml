@@ -4,14 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="Fixes on content section sizing on phones">
+    <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="Fixes on many things">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/css/index.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/DataRenderer.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/DataRenderer.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/delivering.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/delivering.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/pages/welcome.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/pages/welcome.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/utils/Utils.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/utils/Utils.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -142,15 +136,7 @@
       <workItem from="1761287586726" duration="2021000" />
       <workItem from="1762209289756" duration="5668000" />
       <workItem from="1762344686221" duration="45460000" />
-      <workItem from="1763851098429" duration="6517000" />
-    </task>
-    <task id="LOCAL-00017" summary="style: disable tap highlight on iOS Safari and Chrome&#10;- Set -webkit-tap-highlight-color: transparent on all elements">
-      <option name="closed" value="true" />
-      <created>1745534062504</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
-      <option name="project" value="LOCAL" />
-      <updated>1745534062504</updated>
+      <workItem from="1763851098429" duration="10650000" />
     </task>
     <task id="LOCAL-00018" summary="fix: highlight /welcome nav link when on root path">
       <option name="closed" value="true" />
@@ -536,7 +522,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762669464959</updated>
     </task>
-    <option name="localTasksCounter" value="66" />
+    <task id="LOCAL-00066" summary="Fixes on many things">
+      <option name="closed" value="true" />
+      <created>1763911784413</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1763911784413</updated>
+    </task>
+    <option name="localTasksCounter" value="67" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -576,6 +570,7 @@
     <MESSAGE value="Changes in content" />
     <MESSAGE value="Few urgent fixes on page rendering and loading" />
     <MESSAGE value="Fixes on content section sizing on phones" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fixes on content section sizing on phones" />
+    <MESSAGE value="Fixes on many things" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixes on many things" />
   </component>
 </project>
