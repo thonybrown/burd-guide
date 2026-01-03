@@ -137,14 +137,7 @@
       <workItem from="1762209289756" duration="5668000" />
       <workItem from="1762344686221" duration="45460000" />
       <workItem from="1763851098429" duration="10650000" />
-    </task>
-    <task id="LOCAL-00018" summary="fix: highlight /welcome nav link when on root path">
-      <option name="closed" value="true" />
-      <created>1745562610818</created>
-      <option name="number" value="00018" />
-      <option name="presentableId" value="LOCAL-00018" />
-      <option name="project" value="LOCAL" />
-      <updated>1745562610818</updated>
+      <workItem from="1764067361056" duration="8421000" />
     </task>
     <task id="LOCAL-00019" summary="fix: prevent scroll reset when navigating to the same page">
       <option name="closed" value="true" />
@@ -530,7 +523,15 @@
       <option name="project" value="LOCAL" />
       <updated>1763911784413</updated>
     </task>
-    <option name="localTasksCounter" value="67" />
+    <task id="LOCAL-00067" summary="Fixes on many things">
+      <option name="closed" value="true" />
+      <created>1764067409735</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1764067409735</updated>
+    </task>
+    <option name="localTasksCounter" value="68" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
