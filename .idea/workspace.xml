@@ -4,12 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="feat(ui): add download links, layout restyle, pagination, and confetti effect&#10;&#10;- Added download links in the app page section&#10;- Redesigned layout: updated navigation, buttons, and section styles&#10;- Implemented pagination with page count and current page indicator using existing routing&#10;- Added confetti animation effect on completion&#10;- fix: resolved issue preventing text copying and unnecessary page rerenders on click">
+    <list default="true" id="b026daa6-8d4c-4c4d-b21f-5aa17012a72c" name="Changes" comment="Merge remote-tracking branch 'origin/experimental/search-section-string-queries' into experimental/search-section-string-queries">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/css/index.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/static/js/views/Packing.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/static/js/views/Packing.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,12 +16,20 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="HTML File" />
-        <option value="JavaScript File" />
         <option value="CSS File" />
+        <option value="package.json" />
+        <option value="JavaScript File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PREVIEW_PUSH_PROTECTED_ONLY" value="true" />
+    <option name="PUSH_AUTO_UPDATE" value="true" />
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -40,6 +44,9 @@
     &quot;accountId&quot;: &quot;b88b8211-5646-4019-b421-b6aa6287db9e&quot;
   }
 }</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -58,13 +65,14 @@
     &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;Node.js.Apps.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.JSONView.js.executor&quot;: &quot;Run&quot;,
     &quot;Node.js.Welcome.js.executor&quot;: &quot;Run&quot;,
     &quot;Node.js.index.js.executor&quot;: &quot;Run&quot;,
     &quot;Node.js.server.js.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;#1 on experimental/search-section-string-queries&quot;,
     &quot;last_opened_file_path&quot;: &quot;/Users/thony/Documents/Web Projects/Guide/frontend/static/images&quot;,
     &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -81,14 +89,15 @@
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/frontend/static/images" />
+      <recent name="$PROJECT_DIR$/frontend/static/js/pages" />
       <recent name="$PROJECT_DIR$/frontend/static/js/views" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/frontend/static/images" />
-      <recent name="$PROJECT_DIR$/functions" />
-      <recent name="$PROJECT_DIR$/node_modules" />
       <recent name="$PROJECT_DIR$/frontend/static/js" />
+      <recent name="$PROJECT_DIR$/frontend/static/js/utils" />
       <recent name="$PROJECT_DIR$/frontend/static" />
+      <recent name="$PROJECT_DIR$/functions" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -108,177 +117,423 @@
       <workItem from="1745289109403" duration="123435000" />
       <workItem from="1746843849760" duration="1883000" />
       <workItem from="1747174862447" duration="12421000" />
-      <workItem from="1747433051672" duration="753000" />
+      <workItem from="1747433051672" duration="5528000" />
+      <workItem from="1747779850763" duration="930000" />
+      <workItem from="1747823846352" duration="29194000" />
+      <workItem from="1748115255926" duration="22880000" />
+      <workItem from="1748399895380" duration="16940000" />
+      <workItem from="1748632878410" duration="119926000" />
+      <workItem from="1750906808580" duration="172041000" />
+      <workItem from="1752448558295" duration="3523000" />
+      <workItem from="1752703746346" duration="44824000" />
+      <workItem from="1755398326624" duration="611000" />
+      <workItem from="1755695166532" duration="1219000" />
+      <workItem from="1756738382549" duration="1739000" />
+      <workItem from="1758204531861" duration="28978000" />
+      <workItem from="1760572247409" duration="10471000" />
+      <workItem from="1760630171394" duration="10731000" />
+      <workItem from="1760737880188" duration="25683000" />
+      <workItem from="1760824197768" duration="8307000" />
+      <workItem from="1761287586726" duration="2021000" />
+      <workItem from="1762209289756" duration="5668000" />
+      <workItem from="1762344686221" duration="45460000" />
+      <workItem from="1763851098429" duration="10650000" />
+      <workItem from="1764067361056" duration="8421000" />
+      <workItem from="1770700536095" duration="552000" />
     </task>
-    <task id="LOCAL-00001" summary="init commit">
+    <task id="LOCAL-00024" summary="feat(routing): enable section query scroll across all pages&#10;&#10;-Added id attributes to all section elements to support query-based scrolling,&#10;-Section scroll/highlight logic now works across all routed pages,&#10;-Updated internal anchor links to use query-based section navigation.">
       <option name="closed" value="true" />
-      <created>1745324662325</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
+      <created>1747438991874</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
       <option name="project" value="LOCAL" />
-      <updated>1745324662325</updated>
+      <updated>1747438991874</updated>
     </task>
-    <task id="LOCAL-00002" summary="init commit">
+    <task id="LOCAL-00025" summary="feat(routing): enable section query scroll across all pages&#10;&#10;-Added id attributes to all section elements to support query-based scrolling,&#10;-Section scroll/highlight logic now works across all routed pages,&#10;-Updated internal anchor links to use query-based section navigation.">
       <option name="closed" value="true" />
-      <created>1745326382049</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
+      <created>1747439078997</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
       <option name="project" value="LOCAL" />
-      <updated>1745326382049</updated>
+      <updated>1747439078997</updated>
     </task>
-    <task id="LOCAL-00003" summary="Fixed the outdated Express path that caused the app to crash">
+    <task id="LOCAL-00026" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745327473686</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
+      <created>1756738687643</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
       <option name="project" value="LOCAL" />
-      <updated>1745327473686</updated>
+      <updated>1756738687643</updated>
     </task>
-    <task id="LOCAL-00004" summary="Fixed the outdated Express path that caused the app to crash">
+    <task id="LOCAL-00027" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745328430733</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
+      <created>1758431167947</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
       <option name="project" value="LOCAL" />
-      <updated>1745328430733</updated>
+      <updated>1758431167947</updated>
     </task>
-    <task id="LOCAL-00005" summary="Removed the logo for now.">
+    <task id="LOCAL-00028" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745329218814</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
+      <created>1760759176078</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
       <option name="project" value="LOCAL" />
-      <updated>1745329218814</updated>
+      <updated>1760759176078</updated>
     </task>
-    <task id="LOCAL-00006" summary="Fixed design features and text formatting.">
+    <task id="LOCAL-00029" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745412429593</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
+      <created>1760759473722</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
       <option name="project" value="LOCAL" />
-      <updated>1745412429593</updated>
+      <updated>1760759473722</updated>
     </task>
-    <task id="LOCAL-00007" summary="Fixed the open-sidebar-button to be aligned with the navbar.">
+    <task id="LOCAL-00030" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745413477779</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
+      <created>1760760515995</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
       <option name="project" value="LOCAL" />
-      <updated>1745413477779</updated>
+      <updated>1760760515995</updated>
     </task>
-    <task id="LOCAL-00008" summary="Fixed the open-sidebar-button to be aligned with the navbar.">
+    <task id="LOCAL-00031" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745413876638</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
+      <created>1760761365704</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
       <option name="project" value="LOCAL" />
-      <updated>1745413876638</updated>
+      <updated>1760761365704</updated>
     </task>
-    <task id="LOCAL-00009" summary="Fixed the open-sidebar-button to be aligned with the navbar.">
+    <task id="LOCAL-00032" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745413967328</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
+      <created>1760762078081</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
       <option name="project" value="LOCAL" />
-      <updated>1745413967328</updated>
+      <updated>1760762078081</updated>
     </task>
-    <task id="LOCAL-00010" summary="Fixed the open-sidebar-button to be aligned with the navbar.">
+    <task id="LOCAL-00033" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745414113538</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
+      <created>1762453658334</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
       <option name="project" value="LOCAL" />
-      <updated>1745414113538</updated>
+      <updated>1762453658334</updated>
     </task>
-    <task id="LOCAL-00011" summary="Fix: remove express static file handling (Netlify serves frontend)">
+    <task id="LOCAL-00034" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745443457697</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
+      <created>1762454159249</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
       <option name="project" value="LOCAL" />
-      <updated>1745443457697</updated>
+      <updated>1762454159249</updated>
     </task>
-    <task id="LOCAL-00012" summary="fix: add SPA redirect rule to netlify.toml for client-side routing">
+    <task id="LOCAL-00035" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745443921131</created>
-      <option name="number" value="00012" />
-      <option name="presentableId" value="LOCAL-00012" />
+      <created>1762454407666</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
       <option name="project" value="LOCAL" />
-      <updated>1745443921131</updated>
+      <updated>1762454407666</updated>
     </task>
-    <task id="LOCAL-00013" summary="fix: Page links, frontend adjustments and typos.">
+    <task id="LOCAL-00036" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745449732778</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
+      <created>1762454539835</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
       <option name="project" value="LOCAL" />
-      <updated>1745449732778</updated>
+      <updated>1762454539835</updated>
     </task>
-    <task id="LOCAL-00014" summary="feat(Complete): update content">
+    <task id="LOCAL-00037" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745497106339</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
+      <created>1762454647789</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
       <option name="project" value="LOCAL" />
-      <updated>1745497106339</updated>
+      <updated>1762454647790</updated>
     </task>
-    <task id="LOCAL-00015" summary="feat(navbar): add active link indicator and reset scroll on page change&#10;- Added active indicator to navbar links to show current page&#10;- Fixed scroll position issue by resetting scroll on page change">
+    <task id="LOCAL-00038" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745528921526</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
+      <created>1762454836066</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
       <option name="project" value="LOCAL" />
-      <updated>1745528921526</updated>
+      <updated>1762454836066</updated>
     </task>
-    <task id="LOCAL-00016" summary="feat(navbar): reset scroll on menu open and close menu on outside click&#10;- Reset navbar menu scroll position when it is reopened&#10;- Close navbar menu when clicking outside of it">
+    <task id="LOCAL-00039" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745533557529</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
+      <created>1762454919021</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
       <option name="project" value="LOCAL" />
-      <updated>1745533557530</updated>
+      <updated>1762454919021</updated>
     </task>
-    <task id="LOCAL-00017" summary="style: disable tap highlight on iOS Safari and Chrome&#10;- Set -webkit-tap-highlight-color: transparent on all elements">
+    <task id="LOCAL-00040" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745534062504</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
+      <created>1762454962808</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
       <option name="project" value="LOCAL" />
-      <updated>1745534062504</updated>
+      <updated>1762454962808</updated>
     </task>
-    <task id="LOCAL-00018" summary="fix: highlight /welcome nav link when on root path">
+    <task id="LOCAL-00041" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745562610818</created>
-      <option name="number" value="00018" />
-      <option name="presentableId" value="LOCAL-00018" />
+      <created>1762455278272</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
       <option name="project" value="LOCAL" />
-      <updated>1745562610818</updated>
+      <updated>1762455278272</updated>
     </task>
-    <task id="LOCAL-00019" summary="fix: prevent scroll reset when navigating to the same page">
+    <task id="LOCAL-00042" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745564225936</created>
-      <option name="number" value="00019" />
-      <option name="presentableId" value="LOCAL-00019" />
+      <created>1762455742612</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
       <option name="project" value="LOCAL" />
-      <updated>1745564225936</updated>
+      <updated>1762455742612</updated>
     </task>
-    <task id="LOCAL-00020" summary="fix(logo): restore back logo after previous removal">
+    <task id="LOCAL-00043" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1745627567654</created>
-      <option name="number" value="00020" />
-      <option name="presentableId" value="LOCAL-00020" />
+      <created>1762455923403</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
       <option name="project" value="LOCAL" />
-      <updated>1745627567654</updated>
+      <updated>1762455923404</updated>
     </task>
-    <task id="LOCAL-00021" summary="feat(ui): add download links, layout restyle, pagination, and confetti effect&#10;&#10;- Added download links in the app page section&#10;- Redesigned layout: updated navigation, buttons, and section styles&#10;- Implemented pagination with page count and current page indicator using existing routing&#10;- Added confetti animation effect on completion&#10;- fix: resolved issue preventing text copying and unnecessary page rerenders on click">
+    <task id="LOCAL-00044" summary="A lot of new changes">
       <option name="closed" value="true" />
-      <created>1746064463868</created>
-      <option name="number" value="00021" />
-      <option name="presentableId" value="LOCAL-00021" />
+      <created>1762456083655</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
       <option name="project" value="LOCAL" />
-      <updated>1746064463868</updated>
+      <updated>1762456083655</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00045" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1762456211049</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1762456211049</updated>
+    </task>
+    <task id="LOCAL-00046" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1762456758380</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1762456758380</updated>
+    </task>
+    <task id="LOCAL-00047" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1762462749843</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1762462749843</updated>
+    </task>
+    <task id="LOCAL-00048" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1762466307548</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1762466307548</updated>
+    </task>
+    <task id="LOCAL-00049" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1762466790132</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1762466790132</updated>
+    </task>
+    <task id="LOCAL-00050" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1762466977635</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1762466977638</updated>
+    </task>
+    <task id="LOCAL-00051" summary="A lot of new changes">
+      <option name="closed" value="true" />
+      <created>1762467122752</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1762467122752</updated>
+    </task>
+    <task id="LOCAL-00052" summary="Changes in content">
+      <option name="closed" value="true" />
+      <created>1762586490351</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1762586490351</updated>
+    </task>
+    <task id="LOCAL-00053" summary="Changes in content">
+      <option name="closed" value="true" />
+      <created>1762592515207</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1762592515208</updated>
+    </task>
+    <task id="LOCAL-00054" summary="Changes in content">
+      <option name="closed" value="true" />
+      <created>1762592715750</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1762592715750</updated>
+    </task>
+    <task id="LOCAL-00055" summary="Few urgent fixes on page rendering and loading">
+      <option name="closed" value="true" />
+      <created>1762594068910</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1762594068910</updated>
+    </task>
+    <task id="LOCAL-00056" summary="Few urgent fixes on page rendering and loading">
+      <option name="closed" value="true" />
+      <created>1762594220663</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1762594220664</updated>
+    </task>
+    <task id="LOCAL-00057" summary="Few urgent fixes on page rendering and loading">
+      <option name="closed" value="true" />
+      <created>1762594999685</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1762594999685</updated>
+    </task>
+    <task id="LOCAL-00058" summary="Few urgent fixes on page rendering and loading">
+      <option name="closed" value="true" />
+      <created>1762595087053</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1762595087053</updated>
+    </task>
+    <task id="LOCAL-00059" summary="Fixes on content section sizing on phones">
+      <option name="closed" value="true" />
+      <created>1762666537806</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1762666537806</updated>
+    </task>
+    <task id="LOCAL-00060" summary="Fixes on content section sizing on phones">
+      <option name="closed" value="true" />
+      <created>1762666588315</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1762666588316</updated>
+    </task>
+    <task id="LOCAL-00061" summary="Fixes on content section sizing on phones">
+      <option name="closed" value="true" />
+      <created>1762666599486</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1762666599486</updated>
+    </task>
+    <task id="LOCAL-00062" summary="Fixes on content section sizing on phones">
+      <option name="closed" value="true" />
+      <created>1762666835929</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1762666835929</updated>
+    </task>
+    <task id="LOCAL-00063" summary="Fixes on content section sizing on phones">
+      <option name="closed" value="true" />
+      <created>1762666930054</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1762666930054</updated>
+    </task>
+    <task id="LOCAL-00064" summary="Fixes on content section sizing on phones">
+      <option name="closed" value="true" />
+      <created>1762667002376</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1762667002376</updated>
+    </task>
+    <task id="LOCAL-00065" summary="Fixes on content section sizing on phones">
+      <option name="closed" value="true" />
+      <created>1762669464959</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1762669464959</updated>
+    </task>
+    <task id="LOCAL-00066" summary="Fixes on many things">
+      <option name="closed" value="true" />
+      <created>1763911784413</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1763911784413</updated>
+    </task>
+    <task id="LOCAL-00067" summary="Fixes on many things">
+      <option name="closed" value="true" />
+      <created>1764067409735</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1764067409735</updated>
+    </task>
+    <task id="LOCAL-00068" summary="Merge remote-tracking branch 'origin/experimental/search-section-string-queries' into experimental/search-section-string-queries&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <option name="closed" value="true" />
+      <created>1770415300856</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1770415300856</updated>
+    </task>
+    <task id="LOCAL-00069" summary="Merge remote-tracking branch 'origin/experimental/search-section-string-queries' into experimental/search-section-string-queries&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <option name="closed" value="true" />
+      <created>1770415311603</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1770415311603</updated>
+    </task>
+    <task id="LOCAL-00070" summary="Merge remote-tracking branch 'origin/experimental/search-section-string-queries' into experimental/search-section-string-queries&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <option name="closed" value="true" />
+      <created>1770415379218</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1770415379218</updated>
+    </task>
+    <task id="LOCAL-00071" summary="Merge remote-tracking branch 'origin/experimental/search-section-string-queries' into experimental/search-section-string-queries&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml">
+      <option name="closed" value="true" />
+      <created>1770415387677</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1770415387677</updated>
+    </task>
+    <task id="LOCAL-00072" summary="Merge remote-tracking branch 'origin/experimental/search-section-string-queries' into experimental/search-section-string-queries">
+      <option name="closed" value="true" />
+      <created>1770415450392</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1770415450392</updated>
+    </task>
+    <option name="localTasksCounter" value="73" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -296,7 +551,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="init commit" />
     <MESSAGE value="Fixed the outdated Express path that caused the app to crash" />
     <MESSAGE value="Removed the logo for now." />
     <MESSAGE value="Fixed design features and text formatting." />
@@ -312,6 +566,16 @@
     <MESSAGE value="fix: prevent scroll reset when navigating to the same page" />
     <MESSAGE value="fix(logo): restore back logo after previous removal" />
     <MESSAGE value="feat(ui): add download links, layout restyle, pagination, and confetti effect&#10;&#10;- Added download links in the app page section&#10;- Redesigned layout: updated navigation, buttons, and section styles&#10;- Implemented pagination with page count and current page indicator using existing routing&#10;- Added confetti animation effect on completion&#10;- fix: resolved issue preventing text copying and unnecessary page rerenders on click" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(ui): add download links, layout restyle, pagination, and confetti effect&#10;&#10;- Added download links in the app page section&#10;- Redesigned layout: updated navigation, buttons, and section styles&#10;- Implemented pagination with page count and current page indicator using existing routing&#10;- Added confetti animation effect on completion&#10;- fix: resolved issue preventing text copying and unnecessary page rerenders on click" />
+    <MESSAGE value="feat(experimental): add styled search bar and section query scroll prototype&#10;&#10;Styled search bar UI (no functionality yet),&#10;Implemented basic query-based scroll-to-section system&#10;Example: ?section=extra-pay scrolls to #extra-pay card,&#10;Currently highlights with a shake effect,&#10;,&#10;Feature is experimental and only enabled on preview build,&#10;Will improve with timed animations and functional predictive searchbar later" />
+    <MESSAGE value="feat(routing): enable section query scroll across all pages&#10;&#10;-Added id attributes to all section elements to support query-based scrolling,&#10;-Section scroll/highlight logic now works across all routed pages,&#10;-Updated internal anchor links to use query-based section navigation." />
+    <MESSAGE value="A lot of new changes" />
+    <MESSAGE value="Changes in content" />
+    <MESSAGE value="Few urgent fixes on page rendering and loading" />
+    <MESSAGE value="Fixes on content section sizing on phones" />
+    <MESSAGE value="Fixes on many things" />
+    <MESSAGE value="Amended to main branch" />
+    <MESSAGE value="Merge remote-tracking branch 'origin/experimental/search-section-string-queries' into experimental/search-section-string-queries&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml" />
+    <MESSAGE value="Merge remote-tracking branch 'origin/experimental/search-section-string-queries' into experimental/search-section-string-queries" />
+    <option name="LAST_COMMIT_MESSAGE" value="Merge remote-tracking branch 'origin/experimental/search-section-string-queries' into experimental/search-section-string-queries" />
   </component>
 </project>
