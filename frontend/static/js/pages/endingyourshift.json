@@ -1,0 +1,59 @@
+{
+  "page": "🏁 ENDING YOUR SHIFT",
+  "url": "ending",
+  "description": "You’ve made it through the deliveries! Now it’s time to wrap things up",
+  "sections": [
+    {
+      "id": "app-usage-to-end-trip",
+      "title": "📱APP USAGE TO END TRIP",
+      "body": [
+        "If you couldn't deliver all of the packages before the ending time, or had to end your shift for other reasons:",
+        "   1. Scroll down to the **bottom**.",
+        "   2. Click on the yellow button → **[End Trip]**.",
+        "   3. Send an **SMS** with a reason to the support number: **54 54 37 20**.",
+        "   4. Drive back to the hub.",
+        "In case it is not possible for you, then send an email to bud@burd.dk with: **Time when you ended** and the **Reason for ending**.",
+        "✅ Otherwise, if you managed to deliver all of the packages, you do not need to do any of the above."
+      ]
+    },
+    {
+      "id": "leftover-packages",
+      "title": "📦LEFTOVER PACKAGES",
+      "body": [
+        "If you have any leftover packages from your shift that you couldn’t deliver, place them in the metal cage of the hub, as shown in the clip:",
+        "_(Todo, show the gif of placing a parcel)_",
+        "And place them **gently** 😐... especially if there is wine. It's best to deliver all of the packages to avoid the explosion."
+      ]
+    },
+    {
+      "id": "parking",
+      "title": "🚲PARKING",
+      "body": [
+        "We always park our bikes going in reverse. It’s to leave more space and make it easier to access it on your next shift.",
+        "As a team we also want to be considerate of others by leaving as much room as possible for them to park their bike after you. If there is no room, you can leave it outside the door."
+      ]
+    },
+    {
+
+      "id": "charging",
+      "title": "🪫CHARGING",
+      "body": [
+        "Don’t forget to unplug the battery connector from the battery and connect it with the charger. Once it starts charging, you should hear the fan noise and the power supply indicating red."
+      ]
+    },
+    {
+      "id": "lock-the-door",
+      "title": "🚪LOCK THE DOOR",
+      "body": [
+        "Also don’t forget to lock the door unless you see someone is coming."
+      ]
+    },
+    {
+      "id": "complete-the-form",
+      "title": "✅COMPLETE THE FORM",
+      "body": [
+        "After leaving the parking lot, it is **required** that you to complete the 15-second bike check form. This will reduce the amount of faulty bikes as the mechanic will get notified. You will get it sent with an SMS before your shift, but you can also click [here](https://burddelivery.typeform.com/Cargobike)."
+      ]
+    }
+  ]
+}

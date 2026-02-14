@@ -1,0 +1,44 @@
+{
+  "page": "🗒 DETAILS",
+  "url": "details",
+  "description": "Here are some important details to know",
+  "sections": [
+    {
+      "id": "burd-driver-portal",
+      "title": "💻BURD DRIVER PORTAL",
+      "body": [
+        "To check and request extra shifts, see your salary, and performance, please check this daily. Your login is the same as for the driver app (you will get this in an SMS on your first day):",
+        "[driver.burd.dk](http://driver.burd.dk/)"
+      ]
+    },
+    {
+      "id": "email",
+      "title": "📧EMAIL",
+      "body": [
+        "For topics related to sickness, failed deliveries, salary, shifts, send an email to: **[bud@burd.dk](mailto:bud@burd.dk)**",
+        "The warehouse is often busy managing shipping operations. For a higher likelihood of receiving answers to smaller questions, it's best to refer to the details below. 👇"
+      ]
+    },
+    {
+      "id": "support-team",
+      "title": "☎️SUPPORT TEAM",
+      "body": [
+        "For urgencies, when you are on a shift and need to talk to the support about a delivery you are experiencing problems with, you need to call or send an SMS to: **54 54 37 20**"
+      ]
+    },
+    {
+      "id": "job-questions",
+      "title": "😶‍🌫️JOB QUESTIONS",
+      "body": [
+        "For any uncertainties or questions regarding the introduction or daily job operations, you can refer back to this guide, contact your instructor via message, or feel free to ask your fellow bikers."
+      ]
+    },
+    {
+      "id": "gate-code",
+      "title": "🚪GATE CODE",
+      "body": [
+        "To access the entrance or hub gate on the basement floor, you need to enter this code: **4450**"
+      ]
+    }
+  ]
+}

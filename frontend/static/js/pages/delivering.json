@@ -1,0 +1,112 @@
+{
+  "page": "🚚 DELIVERING",
+  "url": "delivering",
+  "description": "Once you’re packed and ready, it’s time to hit the road!",
+  "sections": [
+    {
+      "id": "app-usage-and-delivering",
+      "title": "📱APP USAGE AND DELIVERING",
+      "type": "carousel",
+      "items": [
+        {
+          "body": [
+            "Press start your trip, and click on the navigation icon [🛩️] to automatically have the address set in the **Google Maps**.",
+            "_(Todo, Explain usage of the app with screenshots)_"
+          ]
+        },
+        {
+          "body": [
+            "Always deliver the packages within the given order."
+          ]
+        },
+        {
+          "body": [
+            "If you **have delivered** the package but **forgot to scan it**, you can scan it manually by pressing the [✓] button on the top right corner."
+          ]
+        },
+        {
+          "image": "/static/images/hot_dog_chill.gif",
+          "body": [
+            "_(Todo, Explain usage of the app with screenshots)_"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "package-placement",
+      "title": "🚪PACKAGE PLACEMENT",
+      "body": [
+        "We never leave packages on the streets, unless it’s a private building. If the instructions say to leave it behind the door, then it is always behind the apartment door or a private building door."
+      ]
+    },
+    {
+      "id": "issues-with-the-address",
+      "title": "🏘️ISSUES WITH THE ADDRESS(remove)",
+      "body": [
+        "If the address is wrong, you should spend no more than 2 minutes extra to deliver the package to the actual address. If more time than that is necessary, choose the option that you cannot find the address."
+      ]
+    },
+    {
+      "id": "location-image",
+      "title": "📷LOCATION IMAGE(remove)",
+      "image": "/static/images/hot_dogs_chilling.gif",
+      "body": [
+        "After delivering a package, you have to take a picture of the **location** — either the apartment door or the building, but not the package. Make sure that the customer is not in the picture.",
+        "Remember that the **customer** and the **shop** will be **able to see the image** you took. It is a proof for you as a delivery driver that you have been to that location."
+      ]
+    },
+    {
+      "id": "customer-tracking",
+      "title": "📱CUSTOMER TRACKING",
+      "body": [
+        "The customer will be able to track you on their web tracking site. There is a map where they will see you moving, but it is not always accurate as it takes time to update.",
+        "They will also receive an SMS upon your arrival or if you’re close to arriving."
+      ]
+    },
+    {
+      "id": "handing-over-the-package",
+      "title": "🤗HANDING OVER THE PACKAGE",
+      "body": [
+        "As part of Burd’s mission, we want to make sure to always greet with a smile and say:",
+        "* “🙂 Hi, this is (your first name) from Burd, I have a package for (customer’s first name).”",
+        "* After handing over the package, say: “There you go! 👋 🙂 Have a great evening!”"
+      ]
+    },
+    {
+      "id": "calling-the-customer",
+      "title": "📞CALLING THE CUSTOMER(remove)",
+      "body": [
+        "When you need to call the customer, you have to **call them twice** and **let it ring 4 times** each time.",
+        "You can get the customer’s number via the app by clicking on the [📞] icon upon delivering."
+      ]
+    },
+    {
+      "id": "support-team",
+      "title": "☎️SUPPORT TEAM",
+      "body": [
+        "If there are any problems or questions, like a bike breaking down or needing to end your trip while delivering, send an SMS or call **54 54 37 20**."
+      ]
+    },
+    {
+      "id": "important",
+      "title": "💡️POTENTIAL ISSUES ",
+      "body": [
+        "Here you can read how to find solutions to potential issues during your shift.",
+        "* **Missing or damaged package:**  ",
+        "* **Wine bottle broke:**  ",
+        "* **Bike stopped working:**  ",
+        "* **Failed delivery:**  ",
+        "* **Sickness or injury:**  ",
+        "* **Customer requested to have the package returned:**  ",
+        "If the support is not available, send an email to bud@burd.dk about your issue after your shift. And it will be dealt within the next business day."
+      ]
+    },
+    {
+      "id": "warning",
+      "title": "⚠️WARNING",
+      "body": [
+        "If it is dark outside, make sure to double check if your front light is turned on. To turn it on, hold down the 🔼 button on the controller."
+      ]
+    }
+  ]
+}

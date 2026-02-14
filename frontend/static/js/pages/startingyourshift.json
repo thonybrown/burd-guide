@@ -1,0 +1,45 @@
+{
+  "page": "⚡️ STARTING YOUR SHIFT",
+  "url": "starting",
+  "description": "Before you start your day, here are a few things you should check",
+  "sections": [
+    {
+      "id": "uniform",
+      "title": "👕UNIFORM",
+      "body": [
+        "It is **required** to wear a vest. We also recommend wearing sneakers, and dark comfortable clothing that you don’t mind getting dirty."
+      ]
+    },
+    {
+      "id": "getting-started",
+      "title": "🔋GETTING STARTED",
+      "body": [
+        "Unplug the battery charging cable. Then pull the bike out from the hub and plug in the battery connector. After that, hold down Ⓜ️ button on the controller to power up the bike."
+      ]
+    },
+    {
+      "id": "quick-check-on-the-bike",
+      "title": "🚲QUICK CHECK ON THE BIKE",
+      "body": [
+        "Before you start moving to the meeting place, you want to have a quick peek at the bike if everything is working:",
+        "- Check if there is resistance when pedaling, if not then the rear chain is off and will be fixed by the mechanic in a couple of days.",
+        "- Make sure that the phone holder is not loose and working properly.",
+        "- Check if the bike has a USB port on the bottom edge of the display in case your phone needs one, as some of the bikes may not have it."
+      ]
+    },
+    {
+      "id": "lock-the-door",
+      "title": "🚪LOCK THE DOOR",
+      "body": [
+        "Also don’t forget to close the door unless you see someone is coming."
+      ]
+    },
+    {
+      "id": "meeting-spot",
+      "title": "📍MEETING SPOT",
+      "body": [
+        "After that, you have to appear at the meeting spot, which is on the second floor of the parking basement. It is important that you arrive on time, meeting times can be seen [here](/shifts?section=meeting-times)."
+      ]
+    }
+  ]
+}
